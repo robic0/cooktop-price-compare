@@ -1,319 +1,9 @@
 window.PRODUCTS_DATA = {
-  "lastUpdated": "2026-12-09T17:54:57",
+  "lastUpdated": "2026-12-10T00:14:24",
   "category": "PĹ‚yty indukcyjne do zabudowy",
   "categoryUrl": "https://mediamarkt.pl/pl/category/plyty-indukcyjne-do-zabudowy-25591.html",
   "totalProducts": 300,
   "products": [
-    {
-      "id": "whirlpool-wfs4160bf",
-      "name": "Płyta indukcyjna WHIRLPOOL W Collection WFS4160BF FlexiSide ChefControl 59cm",
-      "model": "WFS4160BF",
-      "brand": "WHIRLPOOL",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 59,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_147374491",
-      "mediamarktPrice": 1599,
-      "ceneoPrice": 1599,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1599,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.95,
-      "reviewCount": 332,
-      "valueScore": 56.4,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-whirlpool-wf-s4160-bf-1425573.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-WFS4160BF",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WFS4160BF",
-        "komputronik": "https://www.komputronik.pl/search?query=WFS4160BF"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-17",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 999,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1599,
-          "ceneo": 1599
-        }
-      ]
-    },
     {
       "id": "electrolux-eiv63449ct",
       "name": "Płyta indukcyjna do zabudowy ELECTROLUX EIV63449CT SaphirMatt® 60 cm 7200W Hob2Hood PowerBoost Czarny Mat",
@@ -329,13 +19,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180683654",
       "mediamarktPrice": 2399,
       "ceneoPrice": 2299,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 15,
@@ -621,6 +311,956 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2399,
           "ceneo": 2299
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
+          "ceneo": 2299
+        }
+      ]
+    },
+    {
+      "id": "electrolux-lir60433",
+      "name": "Płyta Indukcyjna ELECTROLUX LIR60433 Hob2Hood PowerBoost Stop&Go Czarny",
+      "model": "LIR60433",
+      "brand": "ELECTROLUX",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133329734",
+      "mediamarktPrice": 1239,
+      "ceneoPrice": 1184,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "up",
+        "delta": 90,
+        "percent": 7.8,
+        "previousPrice": 1149,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.91,
+      "reviewCount": 34,
+      "valueScore": 23.1,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-electrolux-lir60433-1393481.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-LIR60433",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=LIR60433",
+        "komputronik": "https://www.komputronik.pl/search?query=LIR60433"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1184,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1189,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1259,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1249,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1259,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1199,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1129,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1129,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1129,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1129,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1229,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1229,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1089,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1149,
+          "ceneo": 1184
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1239,
+          "ceneo": 1184
+        }
+      ]
+    },
+    {
+      "id": "whirlpool-wfs4160bf",
+      "name": "Płyta indukcyjna WHIRLPOOL W Collection WFS4160BF FlexiSide ChefControl 59cm",
+      "model": "WFS4160BF",
+      "brand": "WHIRLPOOL",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 59,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_147374491",
+      "mediamarktPrice": 1599,
+      "ceneoPrice": 1599,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1599,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.96,
+      "reviewCount": 333,
+      "valueScore": 56.6,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-whirlpool-wf-s4160-bf-1425573.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-WFS4160BF",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WFS4160BF",
+        "komputronik": "https://www.komputronik.pl/search?query=WFS4160BF"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 999,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1599,
+          "ceneo": 1599
+        }
+      ]
+    },
+    {
+      "id": "whirlpool-wbs0060ne",
+      "name": "Płyta indukcyjna WHIRLPOOL WBS0060NE ConnexionZone 18 poziomów mocy 59cm",
+      "model": "WBS0060NE",
+      "brand": "WHIRLPOOL",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 59,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166340253",
+      "mediamarktPrice": 1199,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1199,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.92,
+      "reviewCount": 25,
+      "valueScore": 20.5,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-whirlpool-wbs0060ne-czarny-1493944.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-WBS0060NE",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WBS0060NE",
+        "komputronik": "https://www.komputronik.pl/search?query=WBS0060NE"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": null
         }
       ]
     },
@@ -639,13 +1279,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133329400",
       "mediamarktPrice": 1689,
       "ceneoPrice": 1389,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1689,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.92,
       "reviewCount": 506,
@@ -936,626 +1576,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1689,
           "ceneo": 1389
-        }
-      ]
-    },
-    {
-      "id": "whirlpool-wbs0060ne",
-      "name": "Płyta indukcyjna WHIRLPOOL WBS0060NE ConnexionZone 18 poziomów mocy 59cm",
-      "model": "WBS0060NE",
-      "brand": "WHIRLPOOL",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 59,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166340253",
-      "mediamarktPrice": 1199,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1199,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.92,
-      "reviewCount": 25,
-      "valueScore": 20.5,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-whirlpool-wbs0060ne-czarny-1493944.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-WBS0060NE",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WBS0060NE",
-        "komputronik": "https://www.komputronik.pl/search?query=WBS0060NE"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-17",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1199,
-          "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "electrolux-lir60433",
-      "name": "Płyta Indukcyjna ELECTROLUX LIR60433 Hob2Hood PowerBoost Stop&Go Czarny",
-      "model": "LIR60433",
-      "brand": "ELECTROLUX",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133329734",
-      "mediamarktPrice": 1149,
-      "ceneoPrice": 1184,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1149,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.91,
-      "reviewCount": 34,
-      "valueScore": 24.9,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-electrolux-lir60433-1393481.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-LIR60433",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=LIR60433",
-        "komputronik": "https://www.komputronik.pl/search?query=LIR60433"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-17",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 1184,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 1189,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 1259,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1249,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 1259,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 1199,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 1129,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 1129,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 1129,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 1129,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 1229,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 1229,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1089,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1149,
-          "ceneo": 1184
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1149,
-          "ceneo": 1184
         },
         {
-          "date": "2026-12-09",
-          "mediamarkt": 1149,
-          "ceneo": 1184
+          "date": "2026-12-10",
+          "mediamarkt": 1689,
+          "ceneo": 1389
         }
       ]
     },
@@ -1574,13 +1599,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183349312",
       "mediamarktPrice": 1398,
       "ceneoPrice": 1224.55,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1398,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.94,
       "reviewCount": 203,
@@ -1871,6 +1896,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1398,
           "ceneo": 1224.55
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1398,
+          "ceneo": 1224.55
         }
       ]
     },
@@ -1889,13 +1919,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159615406",
       "mediamarktPrice": 1999,
       "ceneoPrice": 1912.5,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.89,
       "reviewCount": 148,
@@ -2181,6 +2211,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": 1912.5
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": 1912.5
         }
       ]
     },
@@ -2199,13 +2234,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331573",
       "mediamarktPrice": 1199,
       "ceneoPrice": 952.56,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.79,
       "reviewCount": 53,
@@ -2491,6 +2526,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1199,
           "ceneo": 952.56
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": 952.56
         }
       ]
     },
@@ -2509,13 +2549,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180717273",
       "mediamarktPrice": 1869,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1869,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.92,
       "reviewCount": 13,
@@ -2656,6 +2696,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1869,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1869,
+          "ceneo": null
         }
       ]
     },
@@ -2674,13 +2719,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188395215",
       "mediamarktPrice": 899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 50,
-        "percent": 5.9,
-        "previousPrice": 849,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 899,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -2856,6 +2901,201 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 899,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "electrolux-eiv83443ct",
+      "name": "Płyta indukcyjna do zabudowy ELECTROLUX EIV83443CT Czarny",
+      "model": "EIV83443CT",
+      "brand": "ELECTROLUX",
+      "type": "induction",
+      "size": {
+        "widthCm": 80,
+        "rawWidth": 80,
+        "label": "80 cm",
+        "category": "80cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158036418",
+      "mediamarktPrice": 3149,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 3149,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.33,
+      "reviewCount": 12,
+      "valueScore": 4.8,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-electrolux-eiv83443ct-czarny-1494262.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-EIV83443CT",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EIV83443CT",
+        "komputronik": "https://www.komputronik.pl/search?query=EIV83443CT"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 3149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3149,
+          "ceneo": null
         }
       ]
     },
@@ -2874,13 +3114,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170966692",
       "mediamarktPrice": 1799,
       "ceneoPrice": 1499,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -3166,191 +3406,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1799,
           "ceneo": 1499
-        }
-      ]
-    },
-    {
-      "id": "electrolux-eiv83443ct",
-      "name": "Płyta indukcyjna do zabudowy ELECTROLUX EIV83443CT Czarny",
-      "model": "EIV83443CT",
-      "brand": "ELECTROLUX",
-      "type": "induction",
-      "size": {
-        "widthCm": 80,
-        "rawWidth": 80,
-        "label": "80 cm",
-        "category": "80cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158036418",
-      "mediamarktPrice": 3149,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 3149,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.33,
-      "reviewCount": 12,
-      "valueScore": 4.8,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-electrolux-eiv83443ct-czarny-1494262.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-EIV83443CT",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EIV83443CT",
-        "komputronik": "https://www.komputronik.pl/search?query=EIV83443CT"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 3149,
-          "ceneo": null
         },
         {
-          "date": "2026-11-11",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 3149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 3149,
-          "ceneo": null
+          "date": "2026-12-10",
+          "mediamarkt": 1799,
+          "ceneo": 1499
         }
       ]
     },
@@ -3369,13 +3429,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166340447",
       "mediamarktPrice": 1199,
       "ceneoPrice": 1195,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.92,
       "reviewCount": 25,
@@ -3661,6 +3721,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1199,
           "ceneo": 1195
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": 1195
         }
       ]
     },
@@ -3679,13 +3744,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_190046678",
       "mediamarktPrice": 2331,
       "ceneoPrice": 2499,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2331,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.93,
       "reviewCount": 30,
@@ -3971,6 +4036,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2331,
           "ceneo": 2499
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2331,
+          "ceneo": 2499
         }
       ]
     },
@@ -3989,13 +4059,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_187431557",
       "mediamarktPrice": 2199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 12,
@@ -4176,380 +4246,10 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2199,
           "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "electrolux-eiv63440bw",
-      "name": "Płyta indukcyjna ELECTROLUX EIV63440BW Biała",
-      "model": "EIV63440BW",
-      "brand": "ELECTROLUX",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_168716990",
-      "mediamarktPrice": 1899,
-      "ceneoPrice": 1775,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1899,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.97,
-      "reviewCount": 32,
-      "valueScore": 14.8,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-electrolux-eiv63440bw-1377161.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-EIV63440BW",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EIV63440BW",
-        "komputronik": "https://www.komputronik.pl/search?query=EIV63440BW"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 1919,
-          "ceneo": 1775
         },
         {
-          "date": "2026-10-17",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 1999,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1919,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1899,
-          "ceneo": 1775
-        }
-      ]
-    },
-    {
-      "id": "midea-mih740f38ko",
-      "name": "Płyta indukcyjna MIDEA MIH740F38KO Czarny",
-      "model": "MIH740F38KO",
-      "brand": "MIDEA",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190295171",
-      "mediamarktPrice": 799,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 799,
-        "previousDate": "2026-12-08"
-      },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih740f38ko-czarny-1508107.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-MIH740F38KO",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH740F38KO",
-        "komputronik": "https://www.komputronik.pl/search?query=MIH740F38KO"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1199,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 799,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 799,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 799,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 799,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 799,
+          "date": "2026-12-10",
+          "mediamarkt": 2199,
           "ceneo": null
         }
       ]
@@ -4569,13 +4269,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133329521",
       "mediamarktPrice": 1898,
       "ceneoPrice": 1789,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1898,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 18,
@@ -4861,6 +4561,396 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1898,
           "ceneo": 1789
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1898,
+          "ceneo": 1789
+        }
+      ]
+    },
+    {
+      "id": "midea-mih740f38ko",
+      "name": "Płyta indukcyjna MIDEA MIH740F38KO Czarny",
+      "model": "MIH740F38KO",
+      "brand": "MIDEA",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190295171",
+      "mediamarktPrice": 799,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 799,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih740f38ko-czarny-1508107.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-MIH740F38KO",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH740F38KO",
+        "komputronik": "https://www.komputronik.pl/search?query=MIH740F38KO"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1199,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 799,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 799,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 799,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 799,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 799,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 799,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "bosch-pvs61rhb1e",
+      "name": "Płyta indukcyjna BOSCH PVS61RHB1E Serie 6 Czarny 60cm",
+      "model": "PVS61RHB1E",
+      "brand": "BOSCH",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146652727",
+      "mediamarktPrice": 1899,
+      "ceneoPrice": 1794,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1899,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.98,
+      "reviewCount": 49,
+      "valueScore": 18.4,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-bosch-pvs61rhb1e-serie-6-czarny-60cm-1486831.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-PVS61RHB1E",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=PVS61RHB1E",
+        "komputronik": "https://www.komputronik.pl/search?query=PVS61RHB1E"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1899,
+          "ceneo": 1794
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": 1794
         }
       ]
     },
@@ -4879,13 +4969,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133327064",
       "mediamarktPrice": 1579,
       "ceneoPrice": 1319,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -10,
-        "percent": -0.6,
-        "previousPrice": 1589,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1579,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.81,
       "reviewCount": 286,
@@ -5171,316 +5261,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1579,
           "ceneo": 1319
-        }
-      ]
-    },
-    {
-      "id": "bosch-pvs61rhb1e",
-      "name": "Płyta indukcyjna BOSCH PVS61RHB1E Serie 6 Czarny 60cm",
-      "model": "PVS61RHB1E",
-      "brand": "BOSCH",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146652727",
-      "mediamarktPrice": 1899,
-      "ceneoPrice": 1794,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1899,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.98,
-      "reviewCount": 48,
-      "valueScore": 18.2,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-bosch-pvs61rhb1e-serie-6-czarny-60cm-1486831.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-PVS61RHB1E",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=PVS61RHB1E",
-        "komputronik": "https://www.komputronik.pl/search?query=PVS61RHB1E"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 1899,
-          "ceneo": 1794
         },
         {
-          "date": "2026-10-17",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1899,
-          "ceneo": 1794
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1899,
-          "ceneo": 1794
+          "date": "2026-12-10",
+          "mediamarkt": 1579,
+          "ceneo": 1319
         }
       ]
     },
@@ -5499,13 +5284,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172723309",
       "mediamarktPrice": 2799,
       "ceneoPrice": 2180,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.95,
       "reviewCount": 104,
@@ -5791,6 +5576,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2799,
           "ceneo": 2180
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2799,
+          "ceneo": 2180
         }
       ]
     },
@@ -5809,13 +5599,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173147870",
       "mediamarktPrice": 1099,
       "ceneoPrice": 1099,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -6101,6 +5891,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1099,
           "ceneo": 1099
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099,
+          "ceneo": 1099
         }
       ]
     },
@@ -6119,13 +5914,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_112643689",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.62,
       "reviewCount": 24,
@@ -6206,6 +6001,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -6224,17 +6024,17 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331666",
       "mediamarktPrice": 2299,
       "ceneoPrice": 2439,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.92,
-      "reviewCount": 463,
-      "valueScore": 46.0,
+      "reviewCount": 464,
+      "valueScore": 46.1,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-samsung-nz64b5066gku2-1468288.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-NZ64B5066GK",
@@ -6516,6 +6316,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": 2439
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": 2439
         }
       ]
     },
@@ -6534,13 +6339,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143031568",
       "mediamarktPrice": 1399,
       "ceneoPrice": 1479,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.75,
       "reviewCount": 4,
@@ -6826,6 +6631,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": 1479
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": 1479
         }
       ]
     },
@@ -6844,13 +6654,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180841096",
       "mediamarktPrice": 2249,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2249,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.93,
       "reviewCount": 45,
@@ -7046,6 +6856,331 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2249,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2249,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "midea-mih740f238k0",
+      "name": "Płyta indukcyjna MIDEA MIH740F238K0 Czarny",
+      "model": "MIH740F238K0",
+      "brand": "MIDEA",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184845631",
+      "mediamarktPrice": 599,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 599,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih740f238k0-czarny-1507907.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-MIH740F238K0",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH740F238K0",
+        "komputronik": "https://www.komputronik.pl/search?query=MIH740F238K0"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 599,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 599,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "beko-b300-2",
+      "name": "Płyta Indukcyjna BEKO b300 HII64200FMT IndyFlex Booster Timer PowerManagement 59cm",
+      "model": "B300",
+      "brand": "BEKO",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 59,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188395364",
+      "mediamarktPrice": 1149,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1149,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.25,
+      "reviewCount": 63,
+      "valueScore": 29.4,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-beko-hii64200fmt-1422219.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-B300",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=B300",
+        "komputronik": "https://www.komputronik.pl/search?query=B300"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1299,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 999,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1149,
+          "ceneo": null
         }
       ]
     },
@@ -7064,13 +7199,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165091357",
       "mediamarktPrice": 3299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 30,
-        "percent": 0.9,
-        "previousPrice": 3269,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 3299,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 13,
@@ -7356,14 +7491,19 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3299,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "midea-mih740f238k0",
-      "name": "Płyta indukcyjna MIDEA MIH740F238K0 Czarny",
-      "model": "MIH740F238K0",
-      "brand": "MIDEA",
+      "id": "inna-kih64328b",
+      "name": "Płyta indukcyjna KERNAU KIH 6432-8B FullFlex Czarny mat",
+      "model": "KIH 6432-8B",
+      "brand": "INNA",
       "type": "induction",
       "size": {
         "widthCm": 60,
@@ -7371,300 +7511,150 @@ window.PRODUCTS_DATA = {
         "label": "60 cm (standard)",
         "category": "60cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184845631",
-      "mediamarktPrice": 599,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_188986114",
+      "mediamarktPrice": 2399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
-        "previousPrice": 599,
-        "previousDate": "2026-12-08"
+        "previousPrice": 2399,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
       "valueScore": 0.0,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih740f238k0-czarny-1507907.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-MIH740F238K0",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH740F238K0",
-        "komputronik": "https://www.komputronik.pl/search?query=MIH740F238K0"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-kernau-kih-6432-8b-fullflex-czarny-mat-188985415.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-KIH 6432-8B",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=KIH 6432-8B",
+        "komputronik": "https://www.komputronik.pl/search?query=KIH 6432-8B"
       },
       "priceHistory": [
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 599,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 599,
-          "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "beko-b300-2",
-      "name": "Płyta Indukcyjna BEKO b300 HII64200FMT IndyFlex Booster Timer PowerManagement 59cm",
-      "model": "B300",
-      "brand": "BEKO",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 59,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188395364",
-      "mediamarktPrice": 1149,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1149,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.25,
-      "reviewCount": 63,
-      "valueScore": 29.4,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-beko-hii64200fmt-1422219.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-B300",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=B300",
-        "komputronik": "https://www.komputronik.pl/search?query=B300"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1149,
-          "ceneo": null
-        },
         {
           "date": "2026-11-16",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-17",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-18",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-19",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-20",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-21",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 1299,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 999,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-07",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-08",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
           "ceneo": null
         },
         {
           "date": "2026-12-09",
-          "mediamarkt": 1149,
+          "mediamarkt": 2399,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
           "ceneo": null
         }
       ]
@@ -7684,13 +7674,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_139806333",
       "mediamarktPrice": 999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.33,
       "reviewCount": 6,
@@ -7861,6 +7851,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 999,
+          "ceneo": null
         }
       ]
     },
@@ -7879,13 +7874,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185353430",
       "mediamarktPrice": 749,
       "ceneoPrice": 699,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 749,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -8171,161 +8166,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 749,
           "ceneo": 699
-        }
-      ]
-    },
-    {
-      "id": "inna-kih64328b",
-      "name": "Płyta indukcyjna KERNAU KIH 6432-8B FullFlex Czarny mat",
-      "model": "KIH 6432-8B",
-      "brand": "INNA",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_188986114",
-      "mediamarktPrice": 2399,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 2399,
-        "previousDate": "2026-12-08"
-      },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-kernau-kih-6432-8b-fullflex-czarny-mat-188985415.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-KIH 6432-8B",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=KIH 6432-8B",
-        "komputronik": "https://www.komputronik.pl/search?query=KIH 6432-8B"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 2399,
-          "ceneo": null
         },
         {
-          "date": "2026-11-17",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 2399,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 2399,
-          "ceneo": null
+          "date": "2026-12-10",
+          "mediamarkt": 749,
+          "ceneo": 699
         }
       ]
     },
@@ -8344,13 +8189,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108725534",
       "mediamarktPrice": 1279,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 20,
-        "percent": 1.6,
-        "previousPrice": 1259,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1279,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -8441,316 +8286,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1279,
           "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "samsung-nz64b5046gk",
-      "name": "Płyta Indukcyjna SAMSUNG NZ64B5046GK/U2 Flex Zone Wifi Czarne szkło",
-      "model": "NZ64B5046GK",
-      "brand": "SAMSUNG",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166339789",
-      "mediamarktPrice": 1899,
-      "ceneoPrice": 1942.22,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1899,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.95,
-      "reviewCount": 259,
-      "valueScore": 41.9,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-samsung-nz64b5046gku2-1468287.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-NZ64B5046GK",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ64B5046GK",
-        "komputronik": "https://www.komputronik.pl/search?query=NZ64B5046GK"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
         },
         {
-          "date": "2026-10-17",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 1949,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 2549,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1899,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1899,
-          "ceneo": 1942.22
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1899,
-          "ceneo": 1942.22
+          "date": "2026-12-10",
+          "mediamarkt": 1279,
+          "ceneo": null
         }
       ]
     },
@@ -8769,13 +8309,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331692",
       "mediamarktPrice": 2349,
       "ceneoPrice": 1888.88,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2349,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.98,
       "reviewCount": 131,
@@ -9061,324 +8601,19 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2349,
           "ceneo": 1888.88
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2349,
+          "ceneo": 1888.88
         }
       ]
     },
     {
-      "id": "samsung-nz85c6058gk",
-      "name": "Płyta indukcyjna SAMSUNG NZ85C6058GK/U2",
-      "model": "NZ85C6058GK",
+      "id": "samsung-nz64b5046gk",
+      "name": "Płyta Indukcyjna SAMSUNG NZ64B5046GK/U2 Flex Zone Wifi Czarne szkło",
+      "model": "NZ64B5046GK",
       "brand": "SAMSUNG",
-      "type": "induction",
-      "size": {
-        "widthCm": 80,
-        "rawWidth": 80,
-        "label": "80 cm",
-        "category": "80cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141455069",
-      "mediamarktPrice": 3899,
-      "ceneoPrice": 3389,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 3899,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.93,
-      "reviewCount": 96,
-      "valueScore": 12.4,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-samsung-nz85c6058gku2-1481971.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-NZ85C6058GK",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ85C6058GK",
-        "komputronik": "https://www.komputronik.pl/search?query=NZ85C6058GK"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-10-16",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-17",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-18",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-19",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-20",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-21",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-22",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-23",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-24",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-25",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-26",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-27",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-28",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-29",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-30",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-10-31",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-01",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-02",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-03",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-04",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-05",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-06",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-07",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-08",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-09",
-          "mediamarkt": 3399,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-10",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 3349,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 3169,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 3049,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 3899,
-          "ceneo": 3389
-        }
-      ]
-    },
-    {
-      "id": "gorenje-gi6432bscwf",
-      "name": "Płyta indukcyjna do zabudowy GORENJE GI6432BSCWF Power Boost BridgeArea Czarny",
-      "model": "GI6432BSCWF",
-      "brand": "GORENJE",
       "type": "induction",
       "size": {
         "widthCm": 60,
@@ -9386,301 +8621,496 @@ window.PRODUCTS_DATA = {
         "label": "60 cm (standard)",
         "category": "60cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158835654",
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166339789",
       "mediamarktPrice": 1899,
-      "ceneoPrice": 1479,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoPrice": 1942.22,
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
+      "rating": 4.95,
+      "reviewCount": 259,
+      "valueScore": 41.9,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-gorenje-gi6432bscwf-czarny-1495609.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-GI6432BSCWF",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=GI6432BSCWF",
-        "komputronik": "https://www.komputronik.pl/search?query=GI6432BSCWF"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-samsung-nz64b5046gku2-1468287.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-NZ64B5046GK",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ64B5046GK",
+        "komputronik": "https://www.komputronik.pl/search?query=NZ64B5046GK"
       },
       "priceHistory": [
         {
           "date": "2026-10-16",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-17",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-18",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-19",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-20",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-21",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-22",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-23",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-24",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-25",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-26",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-27",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-28",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-29",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-30",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-10-31",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-01",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-02",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-03",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-04",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-05",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-06",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-07",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-08",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-09",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-10",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-11",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-12",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-13",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-14",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-15",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-16",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-17",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-18",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-19",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-20",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-21",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 1949,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 1899,
-          "ceneo": 1479
+          "mediamarkt": 2549,
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-07",
           "mediamarkt": 1899,
-          "ceneo": 1479
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-08",
           "mediamarkt": 1899,
-          "ceneo": 1479
+          "ceneo": 1942.22
         },
         {
           "date": "2026-12-09",
           "mediamarkt": 1899,
-          "ceneo": 1479
+          "ceneo": 1942.22
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": 1942.22
+        }
+      ]
+    },
+    {
+      "id": "samsung-nz64f3nm1ab",
+      "name": "Płyta SAMSUNG NZ64F3NM1AB",
+      "model": "NZ64F3NM1AB",
+      "brand": "SAMSUNG",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106623414",
+      "mediamarktPrice": 1449,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1449,
+        "previousDate": "2026-12-09"
+      },
+      "rating": 4.54,
+      "reviewCount": 28,
+      "valueScore": 16.6,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-samsung-nz64f3nm1ab-1200083.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-NZ64F3NM1AB",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ64F3NM1AB",
+        "komputronik": "https://www.komputronik.pl/search?query=NZ64F3NM1AB"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1449,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1449,
+          "ceneo": null
         }
       ]
     },
@@ -9699,13 +9129,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108813587",
       "mediamarktPrice": 2099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.57,
       "reviewCount": 23,
@@ -9991,6 +9421,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2099,
+          "ceneo": null
         }
       ]
     },
@@ -10009,13 +9444,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190435371",
       "mediamarktPrice": 2399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.3,
       "reviewCount": 20,
@@ -10056,6 +9491,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
+          "ceneo": null
         }
       ]
     },
@@ -10074,13 +9514,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106623547",
       "mediamarktPrice": 1399,
       "ceneoPrice": 1499,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 10,
@@ -10366,6 +9806,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": 1499
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": 1499
         }
       ]
     },
@@ -10384,13 +9829,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190435274",
       "mediamarktPrice": 1799,
       "ceneoPrice": 4118.99,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.88,
       "reviewCount": 8,
@@ -10676,6 +10121,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1799,
           "ceneo": 4118.99
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1799,
+          "ceneo": 4118.99
         }
       ]
     },
@@ -10694,13 +10144,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143950897",
       "mediamarktPrice": 1699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 4,
@@ -10986,261 +10436,326 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1699,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "gorenje-gi3201bc",
-      "name": "Płyta indukcyjna GORENJE GI3201BC Czarny",
-      "model": "GI3201BC",
-      "brand": "GORENJE",
+      "id": "samsung-nz85c6058gk",
+      "name": "Płyta indukcyjna SAMSUNG NZ85C6058GK/U2",
+      "model": "NZ85C6058GK",
+      "brand": "SAMSUNG",
       "type": "induction",
       "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
+        "widthCm": 80,
+        "rawWidth": 80,
+        "label": "80 cm",
+        "category": "80cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158813023",
-      "mediamarktPrice": 1099,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141455069",
+      "mediamarktPrice": 3899,
+      "ceneoPrice": 3389,
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
-        "previousPrice": 1099,
-        "previousDate": "2026-12-08"
+        "previousPrice": 3899,
+        "previousDate": "2026-12-09"
       },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
+      "rating": 4.93,
+      "reviewCount": 96,
+      "valueScore": 12.4,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-gorenje-gi3201bc-czarny-1495603.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-GI3201BC",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=GI3201BC",
-        "komputronik": "https://www.komputronik.pl/search?query=GI3201BC"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-samsung-nz85c6058gku2-1481971.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-NZ85C6058GK",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ85C6058GK",
+        "komputronik": "https://www.komputronik.pl/search?query=NZ85C6058GK"
       },
       "priceHistory": [
         {
-          "date": "2026-11-22",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-16",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-23",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-17",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-24",
-          "mediamarkt": 949,
-          "ceneo": null
+          "date": "2026-10-18",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-25",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-19",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-26",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-20",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-27",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-21",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-28",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-22",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-29",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-23",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-11-30",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-24",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-01",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-25",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-02",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-26",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-03",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-27",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-04",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-28",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-05",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-29",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-06",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-30",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-07",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-10-31",
+          "mediamarkt": 3399,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-08",
-          "mediamarkt": 1099,
-          "ceneo": null
+          "date": "2026-11-01",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
-          "date": "2026-12-09",
-          "mediamarkt": 1099,
-          "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "midea-mih350d157k0",
-      "name": "Płyta indukcyjna MIDEA MIH350D157K0 Czarny",
-      "model": "MIH350D157K0",
-      "brand": "MIDEA",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184665318",
-      "mediamarktPrice": 429.99,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0.0,
-        "percent": 0.0,
-        "previousPrice": 429.99,
-        "previousDate": "2026-12-08"
-      },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih350d157k0-czarny-1507903.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-MIH350D157K0",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH350D157K0",
-        "komputronik": "https://www.komputronik.pl/search?query=MIH350D157K0"
-      },
-      "priceHistory": [
+          "date": "2026-11-02",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 3399,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 3399,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 3399,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 3349,
+          "ceneo": 3389
+        },
         {
           "date": "2026-11-21",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3349,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3169,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3049,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-07",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-08",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3899,
+          "ceneo": 3389
         },
         {
           "date": "2026-12-09",
-          "mediamarkt": 429.99,
-          "ceneo": null
+          "mediamarkt": 3899,
+          "ceneo": 3389
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3899,
+          "ceneo": 3389
         }
       ]
     },
@@ -11259,13 +10774,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146459764",
       "mediamarktPrice": 2499,
       "ceneoPrice": 1969.06,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2499,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 20,
@@ -11551,6 +11066,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2499,
           "ceneo": 1969.06
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2499,
+          "ceneo": 1969.06
         }
       ]
     },
@@ -11569,13 +11089,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143571791",
       "mediamarktPrice": 1499,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1499,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 3,
@@ -11861,6 +11381,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1499,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1499,
+          "ceneo": null
         }
       ]
     },
@@ -11879,13 +11404,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_188986057",
       "mediamarktPrice": 1649,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1649,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -12016,6 +11541,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1649,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1649,
+          "ceneo": null
         }
       ]
     },
@@ -12034,13 +11564,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171516842",
       "mediamarktPrice": 1065,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1065,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 16,
@@ -12326,6 +11856,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1065,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1065,
+          "ceneo": null
         }
       ]
     },
@@ -12344,13 +11879,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_168618907",
       "mediamarktPrice": 803,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 803,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -12636,6 +12171,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 803,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 803,
+          "ceneo": null
         }
       ]
     },
@@ -12654,13 +12194,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_174034720",
       "mediamarktPrice": 379,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 379,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -12946,6 +12486,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 379,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 379,
+          "ceneo": null
         }
       ]
     },
@@ -12964,13 +12509,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163416690",
       "mediamarktPrice": 3599,
       "ceneoPrice": 3299,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3599,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.87,
       "reviewCount": 39,
@@ -13256,6 +12801,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3599,
           "ceneo": 3299
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3599,
+          "ceneo": 3299
         }
       ]
     },
@@ -13274,13 +12824,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134361011",
       "mediamarktPrice": 2458,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2458,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.91,
       "reviewCount": 161,
@@ -13316,6 +12866,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2458,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2458,
+          "ceneo": null
         }
       ]
     },
@@ -13334,13 +12889,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188395466",
       "mediamarktPrice": 1329,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 30,
-        "percent": 2.3,
-        "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1329,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.25,
       "reviewCount": 63,
@@ -13516,6 +13071,326 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1329,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1329,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "gorenje-gi6432bscwf",
+      "name": "Płyta indukcyjna do zabudowy GORENJE GI6432BSCWF Power Boost BridgeArea Czarny",
+      "model": "GI6432BSCWF",
+      "brand": "GORENJE",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158835654",
+      "mediamarktPrice": 1899,
+      "ceneoPrice": 1479,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1899,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-gorenje-gi6432bscwf-czarny-1495609.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-GI6432BSCWF",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=GI6432BSCWF",
+        "komputronik": "https://www.komputronik.pl/search?query=GI6432BSCWF"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1899,
+          "ceneo": 1479
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": 1479
         }
       ]
     },
@@ -13534,13 +13409,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190434420",
       "mediamarktPrice": 1269,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1269,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.86,
       "reviewCount": 7,
@@ -13581,6 +13456,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1269,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1269,
+          "ceneo": null
         }
       ]
     },
@@ -13599,13 +13479,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173634575",
       "mediamarktPrice": 3195,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3195,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 57,
@@ -13891,6 +13771,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3195,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3195,
+          "ceneo": null
         }
       ]
     },
@@ -13909,13 +13794,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182807489",
       "mediamarktPrice": 449,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 449,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -14201,6 +14086,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 449,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 449,
+          "ceneo": null
         }
       ]
     },
@@ -14219,13 +14109,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_117909736",
       "mediamarktPrice": 839.35,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 839.35,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -14511,6 +14401,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 839.35,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 839.35,
+          "ceneo": null
         }
       ]
     },
@@ -14529,13 +14424,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134151927",
       "mediamarktPrice": 1643.25,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1643.25,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 11,
@@ -14606,6 +14501,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1643.25,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1643.25,
+          "ceneo": null
         }
       ]
     },
@@ -14624,13 +14524,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106954329",
       "mediamarktPrice": 1449,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1449,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.75,
       "reviewCount": 404,
@@ -14896,6 +14796,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1449,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1449,
+          "ceneo": null
         }
       ]
     },
@@ -14914,13 +14819,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_139233498",
       "mediamarktPrice": 389,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 389,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.92,
       "reviewCount": 13,
@@ -15041,6 +14946,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 389,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 389,
+          "ceneo": null
         }
       ]
     },
@@ -15059,13 +14969,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_118250710",
       "mediamarktPrice": 912.57,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 55.57,
-        "percent": 6.5,
-        "previousPrice": 857,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 912.57,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.33,
       "reviewCount": 3,
@@ -15121,6 +15031,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 912.57,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 912.57,
+          "ceneo": null
         }
       ]
     },
@@ -15139,13 +15054,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134151935",
       "mediamarktPrice": 1199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -15236,6 +15151,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": null
         }
       ]
     },
@@ -15254,13 +15174,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134152114",
       "mediamarktPrice": 1849,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1849,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -15546,6 +15466,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1849,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1849,
+          "ceneo": null
         }
       ]
     },
@@ -15564,13 +15489,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134152316",
       "mediamarktPrice": 934,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 934,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -15726,6 +15651,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 934,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 934,
+          "ceneo": null
         }
       ]
     },
@@ -15744,13 +15674,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134152403",
       "mediamarktPrice": 1091.01,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1091.01,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.93,
       "reviewCount": 15,
@@ -16036,6 +15966,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1091.01,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1091.01,
+          "ceneo": null
         }
       ]
     },
@@ -16054,13 +15989,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_139502557",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.09,
       "reviewCount": 11,
@@ -16346,6 +16281,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -16364,13 +16304,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134272269",
       "mediamarktPrice": 103,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 103,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.33,
       "reviewCount": 3,
@@ -16431,6 +16371,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 103,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 103,
+          "ceneo": null
         }
       ]
     },
@@ -16449,13 +16394,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_138116296",
       "mediamarktPrice": 999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -16696,6 +16641,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 999,
+          "ceneo": null
         }
       ]
     },
@@ -16714,13 +16664,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106574293",
       "mediamarktPrice": 1607,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1607,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.31,
       "reviewCount": 13,
@@ -17006,6 +16956,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1607,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1607,
+          "ceneo": null
         }
       ]
     },
@@ -17024,13 +16979,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134360878",
       "mediamarktPrice": 1396,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1396,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -17076,6 +17031,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1396,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1396,
+          "ceneo": null
         }
       ]
     },
@@ -17094,7 +17054,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134360951",
       "mediamarktPrice": 1149,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -17116,315 +17076,595 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1149,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1149,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "electrolux-ehf6343fok",
-      "name": "Płyta grzejna ELECTROLUX Płyta ceramiczna ELECTROLUX EHF 6343FOK Czarny",
-      "model": "EHF 6343FOK",
+      "id": "electrolux-eiv63440bw",
+      "name": "Płyta Indukcyjna ELECTROLUX EIV63440BW Biały",
+      "model": "EIV63440BW",
       "brand": "ELECTROLUX",
-      "type": "ceramic",
+      "type": "induction",
       "size": {
         "widthCm": 60,
         "rawWidth": 60,
         "label": "60 cm (standard)",
         "category": "60cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171506812",
-      "mediamarktPrice": 1199.52,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134363037",
+      "mediamarktPrice": 1928,
+      "ceneoPrice": 1775,
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "up",
-        "delta": 175.52,
-        "percent": 17.1,
-        "previousPrice": 1024,
-        "previousDate": "2026-12-08"
+        "delta": 29,
+        "percent": 1.5,
+        "previousPrice": 1899,
+        "previousDate": "2026-12-09"
       },
-      "rating": 4.91,
-      "reviewCount": 11,
-      "valueScore": 13.6,
+      "rating": 4.96,
+      "reviewCount": 24,
+      "valueScore": 12.6,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-electrolux-ehf6343fok-czarny-136809645.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-EHF 6343FOK",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EHF 6343FOK",
-        "komputronik": "https://www.komputronik.pl/search?query=EHF 6343FOK"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_pyta-indukcyjna-electrolux-eiv63440bw-biay-134363035.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-EIV63440BW",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EIV63440BW",
+        "komputronik": "https://www.komputronik.pl/search?query=EIV63440BW"
       },
       "priceHistory": [
         {
           "date": "2026-10-16",
-          "mediamarkt": 1034,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-17",
-          "mediamarkt": 1034,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-18",
-          "mediamarkt": 1034,
-          "ceneo": null
+          "mediamarkt": 1999,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-19",
-          "mediamarkt": 1034,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-20",
-          "mediamarkt": 1023,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-21",
-          "mediamarkt": 1024,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-22",
-          "mediamarkt": 1023,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-23",
-          "mediamarkt": 1023,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-24",
-          "mediamarkt": 1023,
-          "ceneo": null
+          "mediamarkt": 1919,
+          "ceneo": 1775
         },
         {
           "date": "2026-10-25",
-          "mediamarkt": 1023,
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-26",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-27",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-28",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-29",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-30",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-10-31",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-01",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-02",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-03",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-04",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-05",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-06",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-07",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-08",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-09",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-10",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-11",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-12",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-13",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-14",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-15",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-16",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-17",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-18",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-19",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-20",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1919,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1899,
+          "ceneo": 1775
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1928,
+          "ceneo": 1775
+        }
+      ]
+    },
+    {
+      "id": "beko-hdmi32400dt",
+      "name": "Płyta Indukcyjna BEKO HDMI32400DT Czarny",
+      "model": "HDMI32400DT",
+      "brand": "BEKO",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_136586869",
+      "mediamarktPrice": 1149,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1149,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_pyta-indukcyjna-beko-hdmi32400dt-czarny-136586867.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-HDMI32400DT",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=HDMI32400DT",
+        "komputronik": "https://www.komputronik.pl/search?query=HDMI32400DT"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-10-25",
+          "mediamarkt": 909,
           "ceneo": null
         },
         {
           "date": "2026-10-26",
-          "mediamarkt": 1023,
+          "mediamarkt": 909,
           "ceneo": null
         },
         {
           "date": "2026-10-27",
-          "mediamarkt": 1023,
+          "mediamarkt": 873,
           "ceneo": null
         },
         {
           "date": "2026-10-28",
-          "mediamarkt": 1023,
+          "mediamarkt": 845,
           "ceneo": null
         },
         {
           "date": "2026-10-29",
-          "mediamarkt": 1023,
+          "mediamarkt": 845,
           "ceneo": null
         },
         {
           "date": "2026-10-30",
-          "mediamarkt": 1024,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-10-31",
-          "mediamarkt": 1024,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-01",
-          "mediamarkt": 1024,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-02",
-          "mediamarkt": 1024,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-03",
-          "mediamarkt": 1024,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-04",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-05",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-06",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-07",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-08",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-09",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-10",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-11",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-12",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-13",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-14",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-15",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-16",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-17",
-          "mediamarkt": 1035,
+          "mediamarkt": 907,
           "ceneo": null
         },
         {
           "date": "2026-11-18",
-          "mediamarkt": 1035,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-19",
-          "mediamarkt": 1035,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-20",
-          "mediamarkt": 1035,
+          "mediamarkt": 874,
           "ceneo": null
         },
         {
           "date": "2026-11-21",
-          "mediamarkt": 1035,
+          "mediamarkt": 864,
           "ceneo": null
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 1035,
+          "mediamarkt": 864,
           "ceneo": null
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 1035,
+          "mediamarkt": 1164,
           "ceneo": null
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 1035,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 1024,
+          "mediamarkt": 1149,
           "ceneo": null
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 1024,
+          "mediamarkt": 1084.71,
           "ceneo": null
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 1024,
+          "mediamarkt": 1097.6,
           "ceneo": null
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 1024,
+          "mediamarkt": 1110.8,
           "ceneo": null
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 1024,
+          "mediamarkt": 1110.8,
           "ceneo": null
         },
         {
           "date": "2026-12-07",
-          "mediamarkt": 1024,
+          "mediamarkt": 1110.8,
           "ceneo": null
         },
         {
           "date": "2026-12-08",
-          "mediamarkt": 1024,
+          "mediamarkt": 1110.8,
           "ceneo": null
         },
         {
           "date": "2026-12-09",
-          "mediamarkt": 1199.52,
+          "mediamarkt": 1149,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1149,
           "ceneo": null
         }
       ]
@@ -17444,13 +17684,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_139504417",
       "mediamarktPrice": 2221.19,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2221.19,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.84,
       "reviewCount": 90,
@@ -17736,6 +17976,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2221.19,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2221.19,
+          "ceneo": null
         }
       ]
     },
@@ -17754,13 +17999,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_141852840",
       "mediamarktPrice": 5999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 5999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -18046,6 +18291,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 5999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 5999,
+          "ceneo": null
         }
       ]
     },
@@ -18064,13 +18314,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159615935",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.79,
       "reviewCount": 81,
@@ -18356,6 +18606,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -18374,13 +18629,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144140552",
       "mediamarktPrice": 2399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.78,
       "reviewCount": 18,
@@ -18666,6 +18921,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
+          "ceneo": null
         }
       ]
     },
@@ -18684,13 +18944,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173865625",
       "mediamarktPrice": 5798,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 5798,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -18751,6 +19011,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 5798,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 5798,
+          "ceneo": null
         }
       ]
     },
@@ -18769,13 +19034,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171793856",
       "mediamarktPrice": 2233.42,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.58,
-        "percent": -0.1,
-        "previousPrice": 2235,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2233.42,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 3,
@@ -19061,6 +19326,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2233.42,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2233.42,
+          "ceneo": null
         }
       ]
     },
@@ -19079,13 +19349,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144359655",
       "mediamarktPrice": 3316,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3316,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -19131,6 +19401,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3316,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3316,
+          "ceneo": null
         }
       ]
     },
@@ -19149,13 +19424,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144407998",
       "mediamarktPrice": 1075.23,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 0.61,
-        "percent": 0.1,
-        "previousPrice": 1074.62,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1075.23,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -19201,6 +19476,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1075.23,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1075.23,
+          "ceneo": null
         }
       ]
     },
@@ -19219,13 +19499,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144523958",
       "mediamarktPrice": 1149,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1149,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -19511,6 +19791,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1149,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1149,
+          "ceneo": null
         }
       ]
     },
@@ -19529,13 +19814,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_184811895",
       "mediamarktPrice": 1085,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1085,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 16,
@@ -19581,6 +19866,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1085,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1085,
+          "ceneo": null
         }
       ]
     },
@@ -19599,13 +19889,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_147215073",
       "mediamarktPrice": 1236,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1236,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -19781,6 +20071,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1236,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1236,
+          "ceneo": null
         }
       ]
     },
@@ -19799,13 +20094,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331378",
       "mediamarktPrice": 1999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 3.0,
       "reviewCount": 2,
@@ -20091,6 +20386,51 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "whirlpool-wt1090ba",
+      "name": "Płyta indukcyjna WHIRLPOOL WT1090BA FlexiCook 5 stref 90cm",
+      "model": "WT1090BA",
+      "brand": "WHIRLPOOL",
+      "type": "induction",
+      "size": {
+        "widthCm": 90,
+        "rawWidth": 90,
+        "label": "90 cm",
+        "category": "90cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159616257",
+      "mediamarktPrice": 3299,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 3299,
+        "previousDate": "2026-12-10"
+      },
+      "rating": 4.4,
+      "reviewCount": 5,
+      "valueScore": 3.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-whirlpool-wt-1090-ba-1466270.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-WT1090BA",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WT1090BA",
+        "komputronik": "https://www.komputronik.pl/search?query=WT1090BA"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3299,
+          "ceneo": null
         }
       ]
     },
@@ -20109,13 +20449,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_153515542",
       "mediamarktPrice": 1899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 6,
@@ -20401,6 +20741,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": null
         }
       ]
     },
@@ -20419,13 +20764,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106655853",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -20711,6 +21056,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -20729,13 +21079,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190433916",
       "mediamarktPrice": 2569,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 270,
-        "percent": 11.7,
-        "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 2569,
+        "previousDate": "2026-12-09"
       },
       "rating": 3.0,
       "reviewCount": 2,
@@ -20774,6 +21124,11 @@ window.PRODUCTS_DATA = {
         },
         {
           "date": "2026-12-09",
+          "mediamarkt": 2569,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 2569,
           "ceneo": null
         }
@@ -20816,6 +21171,141 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1149,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1149,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "gorenje-gi3201bc",
+      "name": "Płyta indukcyjna GORENJE GI3201BC Czarny",
+      "model": "GI3201BC",
+      "brand": "GORENJE",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158813023",
+      "mediamarktPrice": 1099,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1099,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-gorenje-gi3201bc-czarny-1495603.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-GI3201BC",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=GI3201BC",
+        "komputronik": "https://www.komputronik.pl/search?query=GI3201BC"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 1099,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099,
+          "ceneo": null
         }
       ]
     },
@@ -20834,13 +21324,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159101818",
       "mediamarktPrice": 3299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.95,
       "reviewCount": 113,
@@ -20876,6 +21366,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3299,
+          "ceneo": null
         }
       ]
     },
@@ -20894,13 +21389,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164746675",
       "mediamarktPrice": 769,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 769,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -20991,6 +21486,146 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 769,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 769,
+          "ceneo": null
+        }
+      ]
+    },
+    {
+      "id": "midea-mih350d157k0",
+      "name": "Płyta indukcyjna MIDEA MIH350D157K0 Czarny",
+      "model": "MIH350D157K0",
+      "brand": "MIDEA",
+      "type": "induction",
+      "size": {
+        "widthCm": 60,
+        "rawWidth": 60,
+        "label": "60 cm (standard)",
+        "category": "60cm"
+      },
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184665318",
+      "mediamarktPrice": 429.99,
+      "ceneoPrice": null,
+      "ceneoCheckedAt": "2026-12-10",
+      "priceChange": {
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 429.99,
+        "previousDate": "2026-12-09"
+      },
+      "rating": null,
+      "reviewCount": 0,
+      "valueScore": 0.0,
+      "links": {
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-midea-mih350d157k0-czarny-1507903.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-MIH350D157K0",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=MIH350D157K0",
+        "komputronik": "https://www.komputronik.pl/search?query=MIH350D157K0"
+      },
+      "priceHistory": [
+        {
+          "date": "2026-11-21",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-22",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-23",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-24",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-25",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-26",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-27",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-28",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-29",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-11-30",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-01",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-02",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-03",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-04",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-05",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-06",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-07",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-08",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-09",
+          "mediamarkt": 429.99,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 429.99,
+          "ceneo": null
         }
       ]
     },
@@ -21009,13 +21644,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150961409",
       "mediamarktPrice": 954,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 954,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -21096,11 +21731,16 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 954,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 954,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "inna-92",
+      "id": "inna-94",
       "name": "Płyty kuchenne CANDY IdeaCID 30/1 Czarny",
       "model": "",
       "brand": "INNA",
@@ -21120,7 +21760,7 @@ window.PRODUCTS_DATA = {
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 699,
-        "previousDate": "2026-12-09"
+        "previousDate": "2026-12-10"
       },
       "rating": 4.83,
       "reviewCount": 6,
@@ -21133,7 +21773,7 @@ window.PRODUCTS_DATA = {
       },
       "priceHistory": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "mediamarkt": 699,
           "ceneo": null
         }
@@ -21154,13 +21794,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150962795",
       "mediamarktPrice": 1999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 4,
@@ -21446,6 +22086,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": null
         }
       ]
     },
@@ -21464,13 +22109,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_153914398",
       "mediamarktPrice": 2299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 27,
@@ -21756,6 +22401,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": null
         }
       ]
     },
@@ -21774,13 +22424,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_157260278",
       "mediamarktPrice": 702,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 702,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -21886,6 +22536,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 702,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 702,
+          "ceneo": null
         }
       ]
     },
@@ -21904,13 +22559,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_156658165",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -21936,6 +22591,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -21954,13 +22614,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_156745967",
       "mediamarktPrice": 1699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -22156,6 +22816,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1699,
+          "ceneo": null
         }
       ]
     },
@@ -22174,13 +22839,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187981087",
       "mediamarktPrice": 1003,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1003,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 3,
@@ -22466,6 +23131,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1003,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1003,
+          "ceneo": null
         }
       ]
     },
@@ -22484,13 +23154,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_156746715",
       "mediamarktPrice": 1699,
       "ceneoPrice": 1422.9,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -22776,6 +23446,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1699,
           "ceneo": 1422.9
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1699,
+          "ceneo": 1422.9
         }
       ]
     },
@@ -22794,13 +23469,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_158963939",
       "mediamarktPrice": 1599,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1599,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.81,
       "reviewCount": 79,
@@ -22996,6 +23671,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1599,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1599,
+          "ceneo": null
         }
       ]
     },
@@ -23014,13 +23694,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_162643087",
       "mediamarktPrice": 849,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 849,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -23306,6 +23986,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 849,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 849,
+          "ceneo": null
         }
       ]
     },
@@ -23324,13 +24009,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187981574",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -23466,6 +24151,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -23484,13 +24174,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187980957",
       "mediamarktPrice": 2349,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2349,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 1,
@@ -23591,6 +24281,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2349,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2349,
+          "ceneo": null
         }
       ]
     },
@@ -23609,13 +24304,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_162643217",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -23901,6 +24596,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -23919,13 +24619,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_166585741",
       "mediamarktPrice": 740,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 740,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -24211,6 +24911,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 740,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 740,
+          "ceneo": null
         }
       ]
     },
@@ -24229,13 +24934,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_168725276",
       "mediamarktPrice": 1199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -24481,6 +25186,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": null
         }
       ]
     },
@@ -24499,13 +25209,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_168725309",
       "mediamarktPrice": 1849,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1849,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -24651,6 +25361,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1849,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1849,
+          "ceneo": null
         }
       ]
     },
@@ -24669,13 +25384,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_168725973",
       "mediamarktPrice": 1306,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1306,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -24741,6 +25456,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1306,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1306,
+          "ceneo": null
         }
       ]
     },
@@ -24759,13 +25479,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_170586204",
       "mediamarktPrice": 665,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 665,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -24841,6 +25561,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 665,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 665,
+          "ceneo": null
         }
       ]
     },
@@ -24859,13 +25584,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_174771065",
       "mediamarktPrice": 2099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -25151,6 +25876,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2099,
+          "ceneo": null
         }
       ]
     },
@@ -25169,13 +25899,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_175236318",
       "mediamarktPrice": 502,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 502,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -25266,6 +25996,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 502,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 502,
+          "ceneo": null
         }
       ]
     },
@@ -25284,13 +26019,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_175236267",
       "mediamarktPrice": 1349,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1349,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -25351,6 +26086,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1349,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1349,
+          "ceneo": null
         }
       ]
     },
@@ -25369,13 +26109,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_175246161",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -25661,6 +26401,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -25679,13 +26424,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_175246041",
       "mediamarktPrice": 672,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -10,
-        "percent": -1.5,
-        "previousPrice": 682,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 672,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -25971,6 +26716,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 672,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 672,
+          "ceneo": null
         }
       ]
     },
@@ -25989,13 +26739,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178274997",
       "mediamarktPrice": 779,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 779,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -26281,6 +27031,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 779,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 779,
+          "ceneo": null
         }
       ]
     },
@@ -26299,13 +27054,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178274978",
       "mediamarktPrice": 849,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 849,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -26591,6 +27346,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 849,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 849,
+          "ceneo": null
         }
       ]
     },
@@ -26609,13 +27369,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178455279",
       "mediamarktPrice": 2190,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2190,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -26741,6 +27501,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2190,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2190,
+          "ceneo": null
         }
       ]
     },
@@ -26759,13 +27524,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178455230",
       "mediamarktPrice": 1698,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1698,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -26801,6 +27566,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1698,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1698,
+          "ceneo": null
         }
       ]
     },
@@ -26819,13 +27589,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178455286",
       "mediamarktPrice": 2512,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2512,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -27111,6 +27881,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2512,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2512,
+          "ceneo": null
         }
       ]
     },
@@ -27129,13 +27904,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_178455245",
       "mediamarktPrice": 2199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -27421,11 +28196,16 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2199,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "inna-121",
+      "id": "inna-123",
       "name": "Płyta indukcyjna HUSLOG 3500 W DualHeat, 2 pola grzewcze, panel dotykowy czarny",
       "model": "",
       "brand": "INNA",
@@ -27445,7 +28225,7 @@ window.PRODUCTS_DATA = {
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 309.99,
-        "previousDate": "2026-12-09"
+        "previousDate": "2026-12-10"
       },
       "rating": null,
       "reviewCount": 0,
@@ -27458,7 +28238,7 @@ window.PRODUCTS_DATA = {
       },
       "priceHistory": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "mediamarkt": 309.99,
           "ceneo": null
         }
@@ -27479,13 +28259,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182348763",
       "mediamarktPrice": 1799,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -27771,6 +28551,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1799,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1799,
+          "ceneo": null
         }
       ]
     },
@@ -27789,13 +28574,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182348847",
       "mediamarktPrice": 1649,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1649,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -28081,6 +28866,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1649,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1649,
+          "ceneo": null
         }
       ]
     },
@@ -28099,13 +28889,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182349571",
       "mediamarktPrice": 449,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 449,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -28286,6 +29076,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 449,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 449,
+          "ceneo": null
         }
       ]
     },
@@ -28304,13 +29099,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182347976",
       "mediamarktPrice": 2299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -28551,6 +29346,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": null
         }
       ]
     },
@@ -28569,13 +29369,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182348072",
       "mediamarktPrice": 2599,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2599,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -28861,6 +29661,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2599,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2599,
+          "ceneo": null
         }
       ]
     },
@@ -28879,13 +29684,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182348855",
       "mediamarktPrice": 3499,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3499,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -29171,6 +29976,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3499,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3499,
+          "ceneo": null
         }
       ]
     },
@@ -29189,13 +29999,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475244",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -29481,6 +30291,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -29499,13 +30314,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475189",
       "mediamarktPrice": 649,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 649,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -29791,6 +30606,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 649,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 649,
+          "ceneo": null
         }
       ]
     },
@@ -29809,13 +30629,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475088",
       "mediamarktPrice": 1899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -29896,6 +30716,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": null
         }
       ]
     },
@@ -29914,13 +30739,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475106",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -30076,6 +30901,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -30094,13 +30924,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475037",
       "mediamarktPrice": 949,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 949,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -30386,6 +31216,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 949,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 949,
+          "ceneo": null
         }
       ]
     },
@@ -30404,13 +31239,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475124",
       "mediamarktPrice": 1099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -30696,6 +31531,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099,
+          "ceneo": null
         }
       ]
     },
@@ -30714,13 +31554,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182475141",
       "mediamarktPrice": 2399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -30826,6 +31666,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
+          "ceneo": null
         }
       ]
     },
@@ -30844,13 +31689,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182696598",
       "mediamarktPrice": 2399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -31136,6 +31981,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2399,
+          "ceneo": null
         }
       ]
     },
@@ -31154,13 +32004,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182696715",
       "mediamarktPrice": 2299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -31446,6 +32296,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": null
         }
       ]
     },
@@ -31464,13 +32319,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_182807360",
       "mediamarktPrice": 999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -31756,6 +32611,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 999,
+          "ceneo": null
         }
       ]
     },
@@ -31774,13 +32634,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_184814893",
       "mediamarktPrice": 2694.38,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2694.38,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -31826,6 +32686,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2694.38,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2694.38,
+          "ceneo": null
         }
       ]
     },
@@ -31844,13 +32709,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185603265",
       "mediamarktPrice": 2099,
       "ceneoPrice": 1739,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -32136,6 +33001,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2099,
           "ceneo": 1739
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2099,
+          "ceneo": 1739
         }
       ]
     },
@@ -32154,13 +33024,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187980428",
       "mediamarktPrice": 2411,
       "ceneoPrice": 2390,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2411,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.55,
       "reviewCount": 38,
@@ -32446,6 +33316,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2411,
           "ceneo": 2390
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2411,
+          "ceneo": 2390
         }
       ]
     },
@@ -32464,13 +33339,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185605306",
       "mediamarktPrice": 1297,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1297,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -32516,6 +33391,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1297,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1297,
+          "ceneo": null
         }
       ]
     },
@@ -32534,13 +33414,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185605339",
       "mediamarktPrice": 3649,
       "ceneoPrice": 3119,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3649,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.95,
       "reviewCount": 279,
@@ -32826,6 +33706,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3649,
           "ceneo": 3119
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3649,
+          "ceneo": 3119
         }
       ]
     },
@@ -32844,13 +33729,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185605931",
       "mediamarktPrice": 1999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -32936,6 +33821,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": null
         }
       ]
     },
@@ -32954,13 +33844,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185605497",
       "mediamarktPrice": 1799,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -33051,6 +33941,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1799,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1799,
+          "ceneo": null
         }
       ]
     },
@@ -33069,13 +33964,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185605119",
       "mediamarktPrice": 1999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 28,
@@ -33231,6 +34126,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": null
         }
       ]
     },
@@ -33249,13 +34149,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979307",
       "mediamarktPrice": 829,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 829,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -33506,6 +34406,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 829,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 829,
+          "ceneo": null
         }
       ]
     },
@@ -33524,13 +34429,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979212",
       "mediamarktPrice": 1099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -33781,6 +34686,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099,
+          "ceneo": null
         }
       ]
     },
@@ -33799,13 +34709,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979071",
       "mediamarktPrice": 1199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -34056,6 +34966,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199,
+          "ceneo": null
         }
       ]
     },
@@ -34074,13 +34989,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979255",
       "mediamarktPrice": 399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -34331,6 +35246,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 399,
+          "ceneo": null
         }
       ]
     },
@@ -34349,13 +35269,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979137",
       "mediamarktPrice": 679,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 679,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -34606,6 +35526,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 679,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 679,
+          "ceneo": null
         }
       ]
     },
@@ -34624,13 +35549,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979115",
       "mediamarktPrice": 899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -34881,6 +35806,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 899,
+          "ceneo": null
         }
       ]
     },
@@ -34899,13 +35829,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_185979188",
       "mediamarktPrice": 699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -35156,6 +36086,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 699,
+          "ceneo": null
         }
       ]
     },
@@ -35174,13 +36109,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_186070548",
       "mediamarktPrice": 979,
       "ceneoPrice": 949,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 979,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -35466,6 +36401,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 979,
           "ceneo": 949
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 979,
+          "ceneo": 949
         }
       ]
     },
@@ -35484,13 +36424,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_186552280",
       "mediamarktPrice": 4321,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 4321,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 4,
@@ -35536,6 +36476,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4321,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4321,
+          "ceneo": null
         }
       ]
     },
@@ -35554,13 +36499,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187262431",
       "mediamarktPrice": 482,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 482,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -35756,6 +36701,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 482,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 482,
+          "ceneo": null
         }
       ]
     },
@@ -35774,13 +36724,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_179181482",
       "mediamarktPrice": 205,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 205,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 3.0,
       "reviewCount": 2,
@@ -35981,6 +36931,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 205,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 205,
+          "ceneo": null
         }
       ]
     },
@@ -35999,13 +36954,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_137552374",
       "mediamarktPrice": 3295,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3295,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.89,
       "reviewCount": 38,
@@ -36111,6 +37066,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3295,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3295,
+          "ceneo": null
         }
       ]
     },
@@ -36129,13 +37089,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173091531",
       "mediamarktPrice": 309,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 309,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 3.0,
       "reviewCount": 2,
@@ -36336,6 +37296,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 309,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 309,
+          "ceneo": null
         }
       ]
     },
@@ -36354,13 +37319,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_92680394",
       "mediamarktPrice": 3179,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3179,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -36646,6 +37611,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3179,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3179,
+          "ceneo": null
         }
       ]
     },
@@ -36664,13 +37634,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190290267",
       "mediamarktPrice": 899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -36711,6 +37681,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 899,
+          "ceneo": null
         }
       ]
     },
@@ -36729,13 +37704,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175598089",
       "mediamarktPrice": 1999,
       "ceneoPrice": 2099,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 5,
@@ -37021,146 +37996,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": 2099
-        }
-      ]
-    },
-    {
-      "id": "siemens-ed651hsc1e",
-      "name": "Płyta indukcyjna do zabudowy SIEMENS ED651HSC1E Czarny",
-      "model": "ED651HSC1E",
-      "brand": "SIEMENS",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159010284",
-      "mediamarktPrice": 1949,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
-        "previousPrice": 1949,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 5.0,
-      "reviewCount": 27,
-      "valueScore": 13.3,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-siemens-ed651hsc1e-czarny-1496447.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-ED651HSC1E",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=ED651HSC1E",
-        "komputronik": "https://www.komputronik.pl/search?query=ED651HSC1E"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 1949,
-          "ceneo": null
         },
         {
-          "date": "2026-11-20",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 1949,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 1949,
-          "ceneo": null
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": 2099
         }
       ]
     },
@@ -37179,13 +38019,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174742826",
       "mediamarktPrice": 1429,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1429,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -37226,6 +38066,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1429,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1429,
+          "ceneo": null
         }
       ]
     },
@@ -37244,13 +38089,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180259106",
       "mediamarktPrice": 4699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 4699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -37326,6 +38171,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4699,
+          "ceneo": null
         }
       ]
     },
@@ -37344,13 +38194,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150963225",
       "mediamarktPrice": 1710.14,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.97,
-        "percent": -0.1,
-        "previousPrice": 1712.11,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1710.14,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -37371,6 +38221,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1710.14,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1710.14,
+          "ceneo": null
         }
       ]
     },
@@ -37389,7 +38244,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180044887",
       "mediamarktPrice": 2049,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -37411,6 +38266,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2049,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2049,
+          "ceneo": null
         }
       ]
     },
@@ -37429,13 +38289,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179411473",
       "mediamarktPrice": 799,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 799,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -37516,6 +38376,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 799,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 799,
+          "ceneo": null
         }
       ]
     },
@@ -37534,13 +38399,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190435063",
       "mediamarktPrice": 1599,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1599,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.66,
       "reviewCount": 38,
@@ -37581,6 +38446,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1599,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1599,
+          "ceneo": null
         }
       ]
     },
@@ -37599,17 +38469,17 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159616030",
       "mediamarktPrice": 1899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.89,
-      "reviewCount": 148,
-      "valueScore": 31.3,
+      "reviewCount": 149,
+      "valueScore": 31.4,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-whirlpool-wls5360bfw-1433760.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-WLS5360BFW",
@@ -37891,6 +38761,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": null
         }
       ]
     },
@@ -37909,13 +38784,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108813569",
       "mediamarktPrice": 1899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 28,
@@ -38201,14 +39076,19 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "samsung-nz64f3nm1ab",
-      "name": "Płyta SAMSUNG NZ64F3NM1AB",
-      "model": "NZ64F3NM1AB",
-      "brand": "SAMSUNG",
+      "id": "siemens-ed651hsc1e",
+      "name": "Płyta indukcyjna do zabudowy SIEMENS ED651HSC1E Czarny",
+      "model": "ED651HSC1E",
+      "brand": "SIEMENS",
       "type": "induction",
       "size": {
         "widthCm": 60,
@@ -38216,175 +39096,135 @@ window.PRODUCTS_DATA = {
         "label": "60 cm (standard)",
         "category": "60cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106623414",
-      "mediamarktPrice": 1449,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159010284",
+      "mediamarktPrice": 1949,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
-        "previousPrice": 1449,
-        "previousDate": "2026-12-08"
+        "previousPrice": 1949,
+        "previousDate": "2026-12-09"
       },
-      "rating": 4.54,
-      "reviewCount": 28,
-      "valueScore": 16.6,
+      "rating": 5.0,
+      "reviewCount": 27,
+      "valueScore": 13.3,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-samsung-nz64f3nm1ab-1200083.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-NZ64F3NM1AB",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=NZ64F3NM1AB",
-        "komputronik": "https://www.komputronik.pl/search?query=NZ64F3NM1AB"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyta-indukcyjna-do-zabudowy-siemens-ed651hsc1e-czarny-1496447.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-ED651HSC1E",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=ED651HSC1E",
+        "komputronik": "https://www.komputronik.pl/search?query=ED651HSC1E"
       },
       "priceHistory": [
         {
-          "date": "2026-11-10",
-          "mediamarkt": 1099,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-11",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-13",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 1449,
-          "ceneo": null
-        },
-        {
           "date": "2026-11-19",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-20",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-21",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-07",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-08",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
           "ceneo": null
         },
         {
           "date": "2026-12-09",
-          "mediamarkt": 1449,
+          "mediamarkt": 1949,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1949,
           "ceneo": null
         }
       ]
@@ -38404,13 +39244,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331685",
       "mediamarktPrice": 2299,
       "ceneoPrice": 1859.99,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.86,
       "reviewCount": 767,
@@ -38696,6 +39536,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": 1859.99
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": 1859.99
         }
       ]
     },
@@ -38714,13 +39559,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163060935",
       "mediamarktPrice": 2499,
       "ceneoPrice": 2499,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2499,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 27,
@@ -39006,6 +39851,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2499,
           "ceneo": 2499
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2499,
+          "ceneo": 2499
         }
       ]
     },
@@ -39024,13 +39874,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165091331",
       "mediamarktPrice": 1299,
       "ceneoPrice": 1248.99,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -39316,6 +40166,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": 1248.99
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": 1248.99
         }
       ]
     },
@@ -39334,13 +40189,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175558073",
       "mediamarktPrice": 1569,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 120,
-        "percent": 8.3,
-        "previousPrice": 1449,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1569,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.64,
       "reviewCount": 14,
@@ -39486,6 +40341,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1569,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1569,
+          "ceneo": null
         }
       ]
     },
@@ -39504,13 +40364,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180466888",
       "mediamarktPrice": 5999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 5999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -39646,6 +40506,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 5999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 5999,
+          "ceneo": null
         }
       ]
     },
@@ -39664,13 +40529,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331674",
       "mediamarktPrice": 3899,
       "ceneoPrice": 3367,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.86,
       "reviewCount": 215,
@@ -39956,11 +40821,16 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3899,
           "ceneo": 3367
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3899,
+          "ceneo": 3367
         }
       ]
     },
     {
-      "id": "inna-178",
+      "id": "inna-179",
       "name": "Podwójna płyta indukcyjna MELISSA 3500 W 2 strefy 10 poziomów 16350030 Czarny",
       "model": "",
       "brand": "INNA",
@@ -39980,7 +40850,7 @@ window.PRODUCTS_DATA = {
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 402.44,
-        "previousDate": "2026-12-09"
+        "previousDate": "2026-12-10"
       },
       "rating": null,
       "reviewCount": 0,
@@ -39993,7 +40863,7 @@ window.PRODUCTS_DATA = {
       },
       "priceHistory": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "mediamarkt": 402.44,
           "ceneo": null
         }
@@ -40014,13 +40884,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_110628871",
       "mediamarktPrice": 2899,
       "ceneoPrice": 2899,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 22,
@@ -40306,6 +41176,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2899,
           "ceneo": 2899
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2899,
+          "ceneo": 2899
         }
       ]
     },
@@ -40324,13 +41199,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184569442",
       "mediamarktPrice": 1549,
       "ceneoPrice": 1567,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 30,
-        "percent": 2.0,
-        "previousPrice": 1519,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1549,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 6,
@@ -40616,6 +41491,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1549,
           "ceneo": 1567
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1549,
+          "ceneo": 1567
         }
       ]
     },
@@ -40634,13 +41514,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144358877",
       "mediamarktPrice": 1808,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1808,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.98,
       "reviewCount": 102,
@@ -40926,6 +41806,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1808,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1808,
+          "ceneo": null
         }
       ]
     },
@@ -40944,13 +41829,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134272122",
       "mediamarktPrice": 2070.7,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2070.7,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -41236,6 +42121,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2070.7,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2070.7,
+          "ceneo": null
         }
       ]
     },
@@ -41254,13 +42144,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557236",
       "mediamarktPrice": 1636.21,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.88,
-        "percent": -0.1,
-        "previousPrice": 1638.09,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1636.21,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.77,
       "reviewCount": 22,
@@ -41526,6 +42416,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1636.21,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1636.21,
+          "ceneo": null
         }
       ]
     },
@@ -41544,13 +42439,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_144074051",
       "mediamarktPrice": 2999,
       "ceneoPrice": 2700,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 11,
-        "percent": 0.4,
-        "previousPrice": 2988,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 2999,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.91,
       "reviewCount": 66,
@@ -41836,6 +42731,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2999,
           "ceneo": 2700
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2999,
+          "ceneo": 2700
         }
       ]
     },
@@ -41852,19 +42752,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106568085",
-      "mediamarktPrice": 2159,
+      "mediamarktPrice": 2162,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "up",
-        "delta": 30,
-        "percent": 1.4,
-        "previousPrice": 2129,
-        "previousDate": "2026-12-08"
+        "delta": 3,
+        "percent": 0.1,
+        "previousPrice": 2159,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.46,
       "reviewCount": 100,
-      "valueScore": 20.7,
+      "valueScore": 20.6,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-siemens-et645hn17e-czarny-106568081.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-ET645HN17E",
@@ -41986,6 +42886,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2159,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2162,
+          "ceneo": null
         }
       ]
     },
@@ -42004,13 +42909,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106568182",
       "mediamarktPrice": 3789.39,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 3789.39,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.89,
       "reviewCount": 98,
@@ -42031,6 +42936,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3789.39,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3789.39,
+          "ceneo": null
         }
       ]
     },
@@ -42049,13 +42959,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106953771",
       "mediamarktPrice": 1093.03,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1093.03,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 2.5,
       "reviewCount": 2,
@@ -42101,6 +43011,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1093.03,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1093.03,
+          "ceneo": null
         }
       ]
     },
@@ -42119,13 +43034,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_106954198",
       "mediamarktPrice": 1931,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 10,
-        "percent": 0.5,
-        "previousPrice": 1921,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1931,
+        "previousDate": "2026-12-09"
       },
       "rating": 2.5,
       "reviewCount": 2,
@@ -42151,6 +43066,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1931,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1931,
+          "ceneo": null
         }
       ]
     },
@@ -42169,13 +43089,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_146304307",
       "mediamarktPrice": 979.15,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 979.15,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -42351,6 +43271,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 979.15,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 979.15,
+          "ceneo": null
         }
       ]
     },
@@ -42369,13 +43294,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134042122",
       "mediamarktPrice": 320,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 2,
-        "percent": 0.6,
-        "previousPrice": 318,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 320,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -42456,6 +43381,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 320,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 320,
+          "ceneo": null
         }
       ]
     },
@@ -42474,13 +43404,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134152583",
       "mediamarktPrice": 1024.4,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.18,
-        "percent": -0.1,
-        "previousPrice": 1025.58,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1024.4,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.2,
       "reviewCount": 5,
@@ -42581,6 +43511,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1024.4,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1024.4,
+          "ceneo": null
         }
       ]
     },
@@ -42599,13 +43534,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134152610",
       "mediamarktPrice": 1714.24,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1714.24,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 11,
@@ -42651,6 +43586,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1714.24,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1714.24,
+          "ceneo": null
         }
       ]
     },
@@ -42667,19 +43607,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134272277",
-      "mediamarktPrice": 1217.98,
+      "mediamarktPrice": 1309,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.4,
-        "percent": -0.1,
-        "previousPrice": 1219.38,
-        "previousDate": "2026-12-08"
+        "trend": "up",
+        "delta": 91.02,
+        "percent": 7.5,
+        "previousPrice": 1217.98,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.33,
       "reviewCount": 3,
-      "valueScore": 6.2,
+      "valueScore": 5.7,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-indesit-ib-65b60-ne-czarny-134272275.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-IB 65B60",
@@ -42731,6 +43671,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1217.98,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1309,
+          "ceneo": null
         }
       ]
     },
@@ -42749,13 +43694,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134273114",
       "mediamarktPrice": 210.74,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 210.74,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -42801,6 +43746,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 210.74,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 210.74,
+          "ceneo": null
         }
       ]
     },
@@ -42819,13 +43769,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134361046",
       "mediamarktPrice": 2140.21,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2140.21,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 17,
@@ -42846,6 +43796,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2140.21,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2140.21,
+          "ceneo": null
         }
       ]
     },
@@ -42864,13 +43819,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133328766",
       "mediamarktPrice": 3799,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 200,
-        "percent": 5.6,
-        "previousPrice": 3599,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 3799,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.91,
       "reviewCount": 64,
@@ -43156,6 +44111,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3799,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3799,
+          "ceneo": null
         }
       ]
     },
@@ -43174,13 +44134,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_135023675",
       "mediamarktPrice": 1284.91,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.47,
-        "percent": -0.1,
-        "previousPrice": 1286.38,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1284.91,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.29,
       "reviewCount": 7,
@@ -43266,6 +44226,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1284.91,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1284.91,
+          "ceneo": null
         }
       ]
     },
@@ -43284,13 +44249,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_136008970",
       "mediamarktPrice": 1939,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 117,
-        "percent": 6.4,
-        "previousPrice": 1822,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1939,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -43321,6 +44286,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1939,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1939,
+          "ceneo": null
         }
       ]
     },
@@ -43339,13 +44309,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173090734",
       "mediamarktPrice": 2479,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2479,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.6,
       "reviewCount": 10,
@@ -43391,270 +44361,325 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2479,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2479,
+          "ceneo": null
         }
       ]
     },
     {
-      "id": "beko-hdmi32400dt",
-      "name": "Płyta Indukcyjna BEKO HDMI32400DT Czarny",
-      "model": "HDMI32400DT",
-      "brand": "BEKO",
-      "type": "induction",
+      "id": "electrolux-ehf6343fok",
+      "name": "Płyta grzejna ELECTROLUX Płyta ceramiczna ELECTROLUX EHF 6343FOK Czarny",
+      "model": "EHF 6343FOK",
+      "brand": "ELECTROLUX",
+      "type": "ceramic",
       "size": {
         "widthCm": 60,
         "rawWidth": 60,
         "label": "60 cm (standard)",
         "category": "60cm"
       },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_136586869",
-      "mediamarktPrice": 1149,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171506812",
+      "mediamarktPrice": 1199.52,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 38.2,
-        "percent": 3.4,
-        "previousPrice": 1110.8,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1199.52,
+        "previousDate": "2026-12-09"
       },
-      "rating": null,
-      "reviewCount": 0,
-      "valueScore": 0.0,
+      "rating": 4.91,
+      "reviewCount": 11,
+      "valueScore": 13.6,
       "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_pyta-indukcyjna-beko-hdmi32400dt-czarny-136586867.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-HDMI32400DT",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=HDMI32400DT",
-        "komputronik": "https://www.komputronik.pl/search?query=HDMI32400DT"
+        "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-electrolux-ehf6343fok-czarny-136809645.html",
+        "ceneo": "https://www.ceneo.pl/;szukaj-EHF 6343FOK",
+        "euro": "https://www.euro.com.pl/search.bhtml?keyword=EHF 6343FOK",
+        "komputronik": "https://www.komputronik.pl/search?query=EHF 6343FOK"
       },
       "priceHistory": [
         {
+          "date": "2026-10-16",
+          "mediamarkt": 1034,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-17",
+          "mediamarkt": 1034,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-18",
+          "mediamarkt": 1034,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-19",
+          "mediamarkt": 1034,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-20",
+          "mediamarkt": 1023,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-21",
+          "mediamarkt": 1024,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-22",
+          "mediamarkt": 1023,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-23",
+          "mediamarkt": 1023,
+          "ceneo": null
+        },
+        {
+          "date": "2026-10-24",
+          "mediamarkt": 1023,
+          "ceneo": null
+        },
+        {
           "date": "2026-10-25",
-          "mediamarkt": 909,
+          "mediamarkt": 1023,
           "ceneo": null
         },
         {
           "date": "2026-10-26",
-          "mediamarkt": 909,
+          "mediamarkt": 1023,
           "ceneo": null
         },
         {
           "date": "2026-10-27",
-          "mediamarkt": 873,
+          "mediamarkt": 1023,
           "ceneo": null
         },
         {
           "date": "2026-10-28",
-          "mediamarkt": 845,
+          "mediamarkt": 1023,
           "ceneo": null
         },
         {
           "date": "2026-10-29",
-          "mediamarkt": 845,
+          "mediamarkt": 1023,
           "ceneo": null
         },
         {
           "date": "2026-10-30",
-          "mediamarkt": 874,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-10-31",
-          "mediamarkt": 874,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-01",
-          "mediamarkt": 874,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-02",
-          "mediamarkt": 874,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-03",
-          "mediamarkt": 874,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-04",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-05",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-06",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-07",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-08",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-09",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-10",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-11",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-12",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-13",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-14",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-15",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-16",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-11-17",
-          "mediamarkt": 907,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-18",
-          "mediamarkt": 874,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-19",
-          "mediamarkt": 874,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-20",
-          "mediamarkt": 874,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-21",
-          "mediamarkt": 864,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-22",
-          "mediamarkt": 864,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-23",
-          "mediamarkt": 1164,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-24",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-25",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-26",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-27",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-28",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-29",
-          "mediamarkt": 1149,
+          "mediamarkt": 1035,
           "ceneo": null
         },
         {
           "date": "2026-11-30",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-01",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-02",
-          "mediamarkt": 1149,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-03",
-          "mediamarkt": 1084.71,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-04",
-          "mediamarkt": 1097.6,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-05",
-          "mediamarkt": 1110.8,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-06",
-          "mediamarkt": 1110.8,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-07",
-          "mediamarkt": 1110.8,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-08",
-          "mediamarkt": 1110.8,
+          "mediamarkt": 1024,
           "ceneo": null
         },
         {
           "date": "2026-12-09",
-          "mediamarkt": 1149,
+          "mediamarkt": 1199.52,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1199.52,
           "ceneo": null
         }
       ]
@@ -43674,13 +44699,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_137211768",
       "mediamarktPrice": 1987.2,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.29,
-        "percent": -0.1,
-        "previousPrice": 1989.49,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1987.2,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.75,
       "reviewCount": 4,
@@ -43946,6 +44971,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1987.2,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1987.2,
+          "ceneo": null
         }
       ]
     },
@@ -43964,13 +44994,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_157528739",
       "mediamarktPrice": 1945.13,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.24,
-        "percent": -0.1,
-        "previousPrice": 1947.37,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1945.13,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.54,
       "reviewCount": 41,
@@ -44091,6 +45121,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1945.13,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1945.13,
+          "ceneo": null
         }
       ]
     },
@@ -44107,19 +45142,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_137212538",
-      "mediamarktPrice": 2588.32,
+      "mediamarktPrice": null,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.97,
-        "percent": -0.1,
-        "previousPrice": 2591.29,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": null,
+        "previousDate": null
       },
       "rating": 1.0,
       "reviewCount": 1,
-      "valueScore": 0.4,
+      "valueScore": 0.0,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-beko-hii85720uft-czarny-137212537.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-HII85720UFT",
@@ -44159,13 +45194,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_165163819",
       "mediamarktPrice": 1301.58,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1301.58,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -44361,6 +45396,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1301.58,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1301.58,
+          "ceneo": null
         }
       ]
     },
@@ -44379,13 +45419,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_162170238",
       "mediamarktPrice": 3781.62,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -4.35,
-        "percent": -0.1,
-        "previousPrice": 3785.97,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 3781.62,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -44636,6 +45676,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3781.62,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3781.62,
+          "ceneo": null
         }
       ]
     },
@@ -44652,19 +45697,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187977457",
-      "mediamarktPrice": 4720,
+      "mediamarktPrice": null,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -187,
-        "percent": -3.8,
-        "previousPrice": 4907,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": null,
+        "previousDate": null
       },
       "rating": 5.0,
       "reviewCount": 2,
-      "valueScore": 1.5,
+      "valueScore": 0.0,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-bosch-serie-6-pvs64rhb1e-czarny-139944659.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-PVS64RHB1E",
@@ -44709,13 +45754,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144446622",
       "mediamarktPrice": 2065.8,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.37,
-        "percent": -0.1,
-        "previousPrice": 2068.17,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2065.8,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -44806,180 +45851,10 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2065.8,
           "ceneo": null
-        }
-      ]
-    },
-    {
-      "id": "whirlpool-wt1090",
-      "name": "Płyta Indukcyjna WHIRLPOOL WT 1090 BA Czarny",
-      "model": "WT 1090",
-      "brand": "WHIRLPOOL",
-      "type": "induction",
-      "size": {
-        "widthCm": 60,
-        "rawWidth": 60,
-        "label": "60 cm (standard)",
-        "category": "60cm"
-      },
-      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_163896895",
-      "mediamarktPrice": 4017.19,
-      "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
-      "priceChange": {
-        "trend": "down",
-        "delta": -4.61,
-        "percent": -0.1,
-        "previousPrice": 4021.8,
-        "previousDate": "2026-12-08"
-      },
-      "rating": 4.4,
-      "reviewCount": 5,
-      "valueScore": 2.4,
-      "links": {
-        "mediamarkt": "https://mediamarkt.pl/pl/product/_pyta-indukcyjna-whirlpool-wt-1090-ba-czarny-140166789.html",
-        "ceneo": "https://www.ceneo.pl/;szukaj-WT 1090",
-        "euro": "https://www.euro.com.pl/search.bhtml?keyword=WT 1090",
-        "komputronik": "https://www.komputronik.pl/search?query=WT 1090"
-      },
-      "priceHistory": [
-        {
-          "date": "2026-11-12",
-          "mediamarkt": 3980.25,
-          "ceneo": null
         },
         {
-          "date": "2026-11-13",
-          "mediamarkt": 3988.13,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-14",
-          "mediamarkt": 3993.47,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-15",
-          "mediamarkt": 3995.1,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-16",
-          "mediamarkt": 3993.74,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-17",
-          "mediamarkt": 3991.66,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-18",
-          "mediamarkt": 3986.68,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-19",
-          "mediamarkt": 3993.65,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-20",
-          "mediamarkt": 3998.09,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-21",
-          "mediamarkt": 4017.55,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-22",
-          "mediamarkt": 4017.55,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-23",
-          "mediamarkt": 4026.96,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-24",
-          "mediamarkt": 4038.28,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-25",
-          "mediamarkt": 4033.48,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-26",
-          "mediamarkt": 4033.48,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-27",
-          "mediamarkt": 4057.56,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-28",
-          "mediamarkt": 4052.22,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-29",
-          "mediamarkt": 4051.49,
-          "ceneo": null
-        },
-        {
-          "date": "2026-11-30",
-          "mediamarkt": 4050.68,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-01",
-          "mediamarkt": 4049.32,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-02",
-          "mediamarkt": 4049.32,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-03",
-          "mediamarkt": 4039,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-04",
-          "mediamarkt": 4019.54,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-05",
-          "mediamarkt": 4024.88,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-06",
-          "mediamarkt": 4027.23,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-07",
-          "mediamarkt": 4027.51,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-08",
-          "mediamarkt": 4021.8,
-          "ceneo": null
-        },
-        {
-          "date": "2026-12-09",
-          "mediamarkt": 4017.19,
+          "date": "2026-12-10",
+          "mediamarkt": 2065.8,
           "ceneo": null
         }
       ]
@@ -44997,15 +45872,15 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_140528607",
-      "mediamarktPrice": 1521,
+      "mediamarktPrice": 1518,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 5,
-        "percent": 0.3,
-        "previousPrice": 1516,
-        "previousDate": "2026-12-08"
+        "trend": "down",
+        "delta": -3,
+        "percent": -0.2,
+        "previousPrice": 1521,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.5,
       "reviewCount": 2,
@@ -45086,6 +45961,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1521,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1518,
+          "ceneo": null
         }
       ]
     },
@@ -45102,15 +45982,15 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_140528632",
-      "mediamarktPrice": 3164,
+      "mediamarktPrice": 3155,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 4,
-        "percent": 0.1,
-        "previousPrice": 3160,
-        "previousDate": "2026-12-08"
+        "trend": "down",
+        "delta": -9,
+        "percent": -0.3,
+        "previousPrice": 3164,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -45211,6 +46091,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3164,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3155,
+          "ceneo": null
         }
       ]
     },
@@ -45229,13 +46114,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_141469176",
       "mediamarktPrice": 1607,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -339.97,
-        "percent": -17.5,
-        "previousPrice": 1946.97,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1607,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 12,
@@ -45521,6 +46406,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1607,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1607,
+          "ceneo": null
         }
       ]
     },
@@ -45539,13 +46429,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_141469177",
       "mediamarktPrice": 2608.78,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.99,
-        "percent": -0.1,
-        "previousPrice": 2611.77,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2608.78,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -45586,6 +46476,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2608.78,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2608.78,
+          "ceneo": null
         }
       ]
     },
@@ -45604,13 +46499,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_141919239",
       "mediamarktPrice": 4599.17,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -5.29,
-        "percent": -0.1,
-        "previousPrice": 4604.46,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 4599.17,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 1,
@@ -45656,6 +46551,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4599.17,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4599.17,
+          "ceneo": null
         }
       ]
     },
@@ -45674,13 +46574,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_142048251",
       "mediamarktPrice": 178,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 3,
-        "percent": 1.7,
-        "previousPrice": 175,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 178,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -45846,6 +46746,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 178,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 178,
+          "ceneo": null
         }
       ]
     },
@@ -45867,7 +46772,7 @@ window.PRODUCTS_DATA = {
       "ceneoCheckedAt": null,
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 694.35,
         "previousDate": "2026-12-09"
@@ -45884,6 +46789,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 694.35,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 694.35,
           "ceneo": null
         }
@@ -45904,13 +46814,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_143903278",
       "mediamarktPrice": 2564,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 43,
-        "percent": 1.7,
-        "previousPrice": 2521,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 2564,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.57,
       "reviewCount": 7,
@@ -45966,6 +46876,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2564,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2564,
+          "ceneo": null
         }
       ]
     },
@@ -45984,13 +46899,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150554623",
       "mediamarktPrice": 1981.79,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.28,
-        "percent": -0.1,
-        "previousPrice": 1984.07,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1981.79,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.84,
       "reviewCount": 31,
@@ -46126,6 +47041,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1981.79,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1981.79,
+          "ceneo": null
         }
       ]
     },
@@ -46144,13 +47064,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150554669",
       "mediamarktPrice": 3828.53,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -4.4,
-        "percent": -0.1,
-        "previousPrice": 3832.93,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 3828.53,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.44,
       "reviewCount": 18,
@@ -46381,6 +47301,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3828.53,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3828.53,
+          "ceneo": null
         }
       ]
     },
@@ -46399,13 +47324,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171795253",
       "mediamarktPrice": 2533.02,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.91,
-        "percent": -0.1,
-        "previousPrice": 2535.93,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2533.02,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.74,
       "reviewCount": 23,
@@ -46656,6 +47581,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2533.02,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2533.02,
+          "ceneo": null
         }
       ]
     },
@@ -46672,19 +47602,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150554845",
-      "mediamarktPrice": 1498.1,
+      "mediamarktPrice": 2605.85,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.72,
-        "percent": -0.1,
-        "previousPrice": 1499.82,
-        "previousDate": "2026-12-08"
+        "trend": "up",
+        "delta": 1107.75,
+        "percent": 73.9,
+        "previousPrice": 1498.1,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 2,
-      "valueScore": 3.8,
+      "valueScore": 2.2,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-hotpoint-hb-3160c-ne-czarny-144357522.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-HB 3160C",
@@ -46931,6 +47861,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1498.1,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2605.85,
+          "ceneo": null
         }
       ]
     },
@@ -46949,13 +47884,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144358003",
       "mediamarktPrice": 2625,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 244,
-        "percent": 10.2,
-        "previousPrice": 2381,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 2625,
+        "previousDate": "2026-12-09"
       },
       "rating": 2.67,
       "reviewCount": 3,
@@ -47036,6 +47971,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2625,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2625,
+          "ceneo": null
         }
       ]
     },
@@ -47054,13 +47994,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557213",
       "mediamarktPrice": 2233.55,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.57,
-        "percent": -0.1,
-        "previousPrice": 2236.12,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2233.55,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 11,
@@ -47141,6 +48081,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2233.55,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2233.55,
+          "ceneo": null
         }
       ]
     },
@@ -47159,13 +48104,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187977199",
       "mediamarktPrice": 3006.63,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -3.46,
-        "percent": -0.1,
-        "previousPrice": 3010.09,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 3006.63,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 1,
@@ -47206,6 +48151,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3006.63,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3006.63,
+          "ceneo": null
         }
       ]
     },
@@ -47224,13 +48174,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557234",
       "mediamarktPrice": 1998.08,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.29,
-        "percent": -0.1,
-        "previousPrice": 2000.37,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1998.08,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.4,
       "reviewCount": 5,
@@ -47481,6 +48431,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1998.08,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1998.08,
+          "ceneo": null
         }
       ]
     },
@@ -47499,13 +48454,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557225",
       "mediamarktPrice": 1903.64,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.18,
-        "percent": -0.1,
-        "previousPrice": 1905.82,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1903.64,
+        "previousDate": "2026-12-09"
       },
       "rating": 1.0,
       "reviewCount": 1,
@@ -47756,6 +48711,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1903.64,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1903.64,
+          "ceneo": null
         }
       ]
     },
@@ -47774,13 +48734,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557230",
       "mediamarktPrice": 2131.12,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.45,
-        "percent": -0.1,
-        "previousPrice": 2133.57,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2131.12,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 10,
@@ -48031,6 +48991,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2131.12,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2131.12,
+          "ceneo": null
         }
       ]
     },
@@ -48047,15 +49012,15 @@ window.PRODUCTS_DATA = {
         "category": "80cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187987784",
-      "mediamarktPrice": 2467.38,
+      "mediamarktPrice": 2454.69,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "down",
-        "delta": -2.84,
-        "percent": -0.1,
-        "previousPrice": 2470.22,
-        "previousDate": "2026-12-08"
+        "delta": -12.69,
+        "percent": -0.5,
+        "previousPrice": 2467.38,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 6,
@@ -48306,6 +49271,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2467.38,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2454.69,
+          "ceneo": null
         }
       ]
     },
@@ -48324,13 +49294,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150557214",
       "mediamarktPrice": 1590.81,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.83,
-        "percent": -0.1,
-        "previousPrice": 1592.64,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1590.81,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -48616,6 +49586,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1590.81,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1590.81,
+          "ceneo": null
         }
       ]
     },
@@ -48634,13 +49609,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173853175",
       "mediamarktPrice": 4332.9,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -4.98,
-        "percent": -0.1,
-        "previousPrice": 4337.88,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 4332.9,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -48686,6 +49661,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4332.9,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4332.9,
+          "ceneo": null
         }
       ]
     },
@@ -48704,13 +49684,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150555142",
       "mediamarktPrice": 1526.19,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.76,
-        "percent": -0.1,
-        "previousPrice": 1527.95,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1526.19,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.71,
       "reviewCount": 7,
@@ -48786,6 +49766,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1526.19,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1526.19,
+          "ceneo": null
         }
       ]
     },
@@ -48804,13 +49789,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150554874",
       "mediamarktPrice": 1073.71,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.23,
-        "percent": -0.1,
-        "previousPrice": 1074.94,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1073.71,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -48901,6 +49886,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1073.71,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1073.71,
+          "ceneo": null
         }
       ]
     },
@@ -48919,13 +49909,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_144588567",
       "mediamarktPrice": 1220.23,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1220.23,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 2.0,
       "reviewCount": 1,
@@ -49211,6 +50201,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1220.23,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1220.23,
+          "ceneo": null
         }
       ]
     },
@@ -49232,7 +50227,7 @@ window.PRODUCTS_DATA = {
       "ceneoCheckedAt": null,
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 598.36,
         "previousDate": "2026-12-09"
@@ -49249,6 +50244,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 598.36,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 598.36,
           "ceneo": null
         }
@@ -49269,13 +50269,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173173249",
       "mediamarktPrice": 2826.5,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2826.5,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.89,
       "reviewCount": 28,
@@ -49316,6 +50316,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2826.5,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2826.5,
+          "ceneo": null
         }
       ]
     },
@@ -49334,13 +50339,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187983746",
       "mediamarktPrice": 3004.72,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -3.46,
-        "percent": -0.1,
-        "previousPrice": 3008.18,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 3004.72,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.98,
       "reviewCount": 43,
@@ -49536,6 +50541,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3004.72,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3004.72,
+          "ceneo": null
         }
       ]
     },
@@ -49554,13 +50564,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150893515",
       "mediamarktPrice": 1107.34,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.28,
-        "percent": -0.1,
-        "previousPrice": 1108.62,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1107.34,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -49606,6 +50616,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1107.34,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1107.34,
+          "ceneo": null
         }
       ]
     },
@@ -49624,13 +50639,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171786648",
       "mediamarktPrice": 1135.57,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.3,
-        "percent": -0.1,
-        "previousPrice": 1136.87,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1135.57,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -49726,6 +50741,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1135.57,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1135.57,
+          "ceneo": null
         }
       ]
     },
@@ -49744,13 +50764,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150554683",
       "mediamarktPrice": 1336.74,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.54,
-        "percent": -0.1,
-        "previousPrice": 1338.28,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1336.74,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -49776,6 +50796,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1336.74,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1336.74,
+          "ceneo": null
         }
       ]
     },
@@ -49794,7 +50819,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331397",
       "mediamarktPrice": 3699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -49816,6 +50841,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3699,
+          "ceneo": null
         }
       ]
     },
@@ -49834,13 +50864,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331445",
       "mediamarktPrice": 2199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -50126,6 +51156,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2199,
+          "ceneo": null
         }
       ]
     },
@@ -50144,13 +51179,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106623557",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.88,
       "reviewCount": 8,
@@ -50391,6 +51426,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -50409,13 +51449,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_151804156",
       "mediamarktPrice": 1538.31,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.77,
-        "percent": -0.1,
-        "previousPrice": 1540.08,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1538.31,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -50701,6 +51741,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1538.31,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1538.31,
+          "ceneo": null
         }
       ]
     },
@@ -50719,13 +51764,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133331583",
       "mediamarktPrice": 1899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1899,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 21,
@@ -50881,6 +51926,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1899,
+          "ceneo": null
         }
       ]
     },
@@ -50899,13 +51949,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_146950175",
       "mediamarktPrice": 659.15,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 659.15,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -50951,6 +52001,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 659.15,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 659.15,
+          "ceneo": null
         }
       ]
     },
@@ -50969,13 +52024,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_146950200",
       "mediamarktPrice": 309.24,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 309.24,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -51021,6 +52076,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 309.24,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 309.24,
+          "ceneo": null
         }
       ]
     },
@@ -51039,13 +52099,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150893416",
       "mediamarktPrice": 1450.13,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.66,
-        "percent": -0.1,
-        "previousPrice": 1451.79,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1450.13,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -51331,6 +52391,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1450.13,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1450.13,
+          "ceneo": null
         }
       ]
     },
@@ -51349,13 +52414,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_147342996",
       "mediamarktPrice": 1658.58,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.9,
-        "percent": -0.1,
-        "previousPrice": 1660.48,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1658.58,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -51551,6 +52616,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1658.58,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1658.58,
+          "ceneo": null
         }
       ]
     },
@@ -51569,13 +52639,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_147778446",
       "mediamarktPrice": 2190.68,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.52,
-        "percent": -0.1,
-        "previousPrice": 2193.2,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2190.68,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -51776,6 +52846,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2190.68,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2190.68,
+          "ceneo": null
         }
       ]
     },
@@ -51794,13 +52869,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134676105",
       "mediamarktPrice": 5999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 5999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 3.0,
       "reviewCount": 2,
@@ -52086,6 +53161,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 5999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 5999,
+          "ceneo": null
         }
       ]
     },
@@ -52104,13 +53184,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143948140",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.5,
       "reviewCount": 2,
@@ -52396,6 +53476,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -52414,13 +53499,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143646325",
       "mediamarktPrice": 1599,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1599,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -52706,6 +53791,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1599,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1599,
+          "ceneo": null
         }
       ]
     },
@@ -52724,13 +53814,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148414205",
       "mediamarktPrice": 1839.47,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.11,
-        "percent": -0.1,
-        "previousPrice": 1841.58,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1839.47,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 38,
@@ -53016,6 +54106,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1839.47,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1839.47,
+          "ceneo": null
         }
       ]
     },
@@ -53034,13 +54129,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_171794325",
       "mediamarktPrice": 1746.93,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.01,
-        "percent": -0.1,
-        "previousPrice": 1748.94,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1746.93,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.25,
       "reviewCount": 12,
@@ -53291,6 +54386,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1746.93,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1746.93,
+          "ceneo": null
         }
       ]
     },
@@ -53309,13 +54409,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148506710",
       "mediamarktPrice": 2359.11,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2359.11,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.78,
       "reviewCount": 23,
@@ -53356,6 +54456,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2359.11,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2359.11,
+          "ceneo": null
         }
       ]
     },
@@ -53374,13 +54479,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148506763",
       "mediamarktPrice": 1013.13,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.16,
-        "percent": -0.1,
-        "previousPrice": 1014.29,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1013.13,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -53666,6 +54771,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1013.13,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1013.13,
+          "ceneo": null
         }
       ]
     },
@@ -53684,13 +54794,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173091627",
       "mediamarktPrice": 1533,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1,
-        "percent": -0.1,
-        "previousPrice": 1534,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1533,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -53886,6 +54996,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1533,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1533,
+          "ceneo": null
         }
       ]
     },
@@ -53904,13 +55019,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148506785",
       "mediamarktPrice": 4913.38,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -5.64,
-        "percent": -0.1,
-        "previousPrice": 4919.02,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 4913.38,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -54161,6 +55276,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4913.38,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4913.38,
+          "ceneo": null
         }
       ]
     },
@@ -54179,13 +55299,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148506799",
       "mediamarktPrice": 1761.62,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.03,
-        "percent": -0.1,
-        "previousPrice": 1763.65,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1761.62,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -54471,6 +55591,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1761.62,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1761.62,
+          "ceneo": null
         }
       ]
     },
@@ -54489,13 +55614,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148506805",
       "mediamarktPrice": 1294.36,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1294.36,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -54576,6 +55701,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1294.36,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1294.36,
+          "ceneo": null
         }
       ]
     },
@@ -54594,13 +55724,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_148510594",
       "mediamarktPrice": 1720.93,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.98,
-        "percent": -0.1,
-        "previousPrice": 1722.91,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1720.93,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -54886,6 +56016,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1720.93,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1720.93,
+          "ceneo": null
         }
       ]
     },
@@ -54904,13 +56039,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_177672662",
       "mediamarktPrice": 1090.84,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.25,
-        "percent": -0.1,
-        "previousPrice": 1092.09,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1090.84,
+        "previousDate": "2026-12-09"
       },
       "rating": 1.0,
       "reviewCount": 1,
@@ -55151,6 +56286,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1090.84,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1090.84,
+          "ceneo": null
         }
       ]
     },
@@ -55189,6 +56329,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 1349,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 1349,
           "ceneo": null
         }
@@ -55231,6 +56376,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1499,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1499,
+          "ceneo": null
         }
       ]
     },
@@ -55271,6 +56421,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1999,
+          "ceneo": null
         }
       ]
     },
@@ -55289,13 +56444,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154744095",
       "mediamarktPrice": 1699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -55396,6 +56551,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1699,
+          "ceneo": null
         }
       ]
     },
@@ -55414,13 +56574,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160529622",
       "mediamarktPrice": 1399,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1399,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 1,
@@ -55521,6 +56681,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1399,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1399,
+          "ceneo": null
         }
       ]
     },
@@ -55539,13 +56704,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160529278",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 4.0,
       "reviewCount": 5,
@@ -55646,6 +56811,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -55664,13 +56834,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158877041",
       "mediamarktPrice": 1449,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1449,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -55771,6 +56941,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1449,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1449,
+          "ceneo": null
         }
       ]
     },
@@ -55789,13 +56964,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150059304",
       "mediamarktPrice": 1015.57,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.17,
-        "percent": -0.1,
-        "previousPrice": 1016.74,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1015.57,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.5,
       "reviewCount": 2,
@@ -55896,6 +57071,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1015.57,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1015.57,
+          "ceneo": null
         }
       ]
     },
@@ -55914,13 +57094,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170428604",
       "mediamarktPrice": 829,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 829,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -56206,6 +57386,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 829,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 829,
+          "ceneo": null
         }
       ]
     },
@@ -56224,13 +57409,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_161901722",
       "mediamarktPrice": 1820.29,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -88.71,
-        "percent": -4.6,
-        "previousPrice": 1909,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1820.29,
+        "previousDate": "2026-12-09"
       },
       "rating": 4.97,
       "reviewCount": 38,
@@ -56516,6 +57701,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1820.29,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1820.29,
+          "ceneo": null
         }
       ]
     },
@@ -56534,13 +57724,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177580922",
       "mediamarktPrice": 1099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -56641,6 +57831,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099,
+          "ceneo": null
         }
       ]
     },
@@ -56659,13 +57854,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179077946",
       "mediamarktPrice": 1649,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1649,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -56766,6 +57961,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1649,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1649,
+          "ceneo": null
         }
       ]
     },
@@ -56784,13 +57984,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175982301",
       "mediamarktPrice": 2199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2199,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -56891,6 +58091,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2199,
+          "ceneo": null
         }
       ]
     },
@@ -56909,13 +58114,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175676791",
       "mediamarktPrice": 2299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2299,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 1,
@@ -57051,6 +58256,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2299,
+          "ceneo": null
         }
       ]
     },
@@ -57069,13 +58279,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150511361",
       "mediamarktPrice": 1391.06,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.6,
-        "percent": -0.1,
-        "previousPrice": 1392.66,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1391.06,
+        "previousDate": "2026-12-09"
       },
       "rating": 2.44,
       "reviewCount": 16,
@@ -57171,6 +58381,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1391.06,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1391.06,
+          "ceneo": null
         }
       ]
     },
@@ -57189,13 +58404,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150525523",
       "mediamarktPrice": 1099.45,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.26,
-        "percent": -0.1,
-        "previousPrice": 1100.71,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1099.45,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57291,6 +58506,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1099.45,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1099.45,
+          "ceneo": null
         }
       ]
     },
@@ -57309,13 +58529,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150532059",
       "mediamarktPrice": 1439.48,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -1.65,
-        "percent": -0.1,
-        "previousPrice": 1441.13,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 1439.48,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57411,6 +58631,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1439.48,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1439.48,
+          "ceneo": null
         }
       ]
     },
@@ -57429,13 +58654,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150537546",
       "mediamarktPrice": 1750,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -39,
-        "percent": -2.2,
-        "previousPrice": 1789,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 1750,
+        "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 2,
@@ -57531,6 +58756,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1750,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1750,
+          "ceneo": null
         }
       ]
     },
@@ -57549,13 +58779,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150540260",
       "mediamarktPrice": 1073.8,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1073.8,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57596,6 +58826,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1073.8,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1073.8,
+          "ceneo": null
         }
       ]
     },
@@ -57614,13 +58849,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177730964",
       "mediamarktPrice": 1699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 1699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57716,6 +58951,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1699,
+          "ceneo": null
         }
       ]
     },
@@ -57734,13 +58974,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150626895",
       "mediamarktPrice": 2181.49,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "down",
-        "delta": -2.51,
-        "percent": -0.1,
-        "previousPrice": 2184,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0.0,
+        "percent": 0.0,
+        "previousPrice": 2181.49,
+        "previousDate": "2026-12-09"
       },
       "rating": 3.82,
       "reviewCount": 11,
@@ -57831,6 +59071,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2181.49,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2181.49,
+          "ceneo": null
         }
       ]
     },
@@ -57849,13 +59094,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180329992",
       "mediamarktPrice": 2999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 2999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57881,6 +59126,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2999,
+          "ceneo": null
         }
       ]
     },
@@ -57899,13 +59149,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180466243",
       "mediamarktPrice": 7499,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 7499,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57931,6 +59181,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 7499,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 7499,
+          "ceneo": null
         }
       ]
     },
@@ -57949,13 +59204,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180467436",
       "mediamarktPrice": 5099,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 5099,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -57981,6 +59236,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 5099,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 5099,
+          "ceneo": null
         }
       ]
     },
@@ -57999,13 +59259,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180468467",
       "mediamarktPrice": 4999,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 4999,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -58031,6 +59291,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 4999,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 4999,
+          "ceneo": null
         }
       ]
     },
@@ -58049,13 +59314,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181891278",
       "mediamarktPrice": 3699,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
         "percent": 0.0,
         "previousPrice": 3699,
-        "previousDate": "2026-12-08"
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -58076,6 +59341,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3699,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3699,
+          "ceneo": null
         }
       ]
     },
@@ -58094,13 +59364,13 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181907009",
       "mediamarktPrice": 3199,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "up",
-        "delta": 100,
-        "percent": 3.2,
-        "previousPrice": 3099,
-        "previousDate": "2026-12-08"
+        "trend": "stable",
+        "delta": 0,
+        "percent": 0.0,
+        "previousPrice": 3199,
+        "previousDate": "2026-12-09"
       },
       "rating": null,
       "reviewCount": 0,
@@ -58121,6 +59391,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3199,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3199,
+          "ceneo": null
         }
       ]
     },
@@ -58139,7 +59414,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181907564",
       "mediamarktPrice": 1039,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58161,6 +59436,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1039,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1039,
+          "ceneo": null
         }
       ]
     },
@@ -58179,7 +59459,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182094467",
       "mediamarktPrice": 829,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58201,6 +59481,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 829,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 829,
+          "ceneo": null
         }
       ]
     },
@@ -58219,7 +59504,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181889674",
       "mediamarktPrice": 1299,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58241,6 +59526,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1299,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1299,
+          "ceneo": null
         }
       ]
     },
@@ -58259,7 +59549,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185933858",
       "mediamarktPrice": 2049,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58281,6 +59571,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2049,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2049,
+          "ceneo": null
         }
       ]
     },
@@ -58299,7 +59594,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184830616",
       "mediamarktPrice": 1499,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58321,6 +59616,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 1499,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 1499,
+          "ceneo": null
         }
       ]
     },
@@ -58339,7 +59639,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186888957",
       "mediamarktPrice": 899,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58361,6 +59661,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 899,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 899,
+          "ceneo": null
         }
       ]
     },
@@ -58379,7 +59684,7 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150961292",
       "mediamarktPrice": 2295,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
         "delta": 0,
@@ -58401,6 +59706,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 2295,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 2295,
+          "ceneo": null
         }
       ]
     },
@@ -58419,10 +59729,10 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150961299",
       "mediamarktPrice": 2208.61,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2208.61,
         "previousDate": "2026-12-09"
@@ -58439,6 +59749,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 2208.61,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 2208.61,
           "ceneo": null
         }
@@ -58459,10 +59774,10 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_187988119",
       "mediamarktPrice": 1762.07,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 1762.07,
         "previousDate": "2026-12-09"
@@ -58479,6 +59794,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 1762.07,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 1762.07,
           "ceneo": null
         }
@@ -58499,10 +59819,10 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150043922",
       "mediamarktPrice": 2098.42,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 2098.42,
         "previousDate": "2026-12-09"
@@ -58519,6 +59839,11 @@ window.PRODUCTS_DATA = {
       "priceHistory": [
         {
           "date": "2026-12-09",
+          "mediamarkt": 2098.42,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
           "mediamarkt": 2098.42,
           "ceneo": null
         }
@@ -58539,10 +59864,10 @@ window.PRODUCTS_DATA = {
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150961798",
       "mediamarktPrice": 3983.46,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
         "trend": "stable",
-        "delta": 0,
+        "delta": 0.0,
         "percent": 0.0,
         "previousPrice": 3983.46,
         "previousDate": "2026-12-09"
@@ -58561,6 +59886,11 @@ window.PRODUCTS_DATA = {
           "date": "2026-12-09",
           "mediamarkt": 3983.46,
           "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3983.46,
+          "ceneo": null
         }
       ]
     },
@@ -58577,19 +59907,19 @@ window.PRODUCTS_DATA = {
         "category": "60cm"
       },
       "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_150961808",
-      "mediamarktPrice": 3427.57,
+      "mediamarktPrice": 3634,
       "ceneoPrice": null,
-      "ceneoCheckedAt": "2026-12-09",
+      "ceneoCheckedAt": "2026-12-10",
       "priceChange": {
-        "trend": "stable",
-        "delta": 0,
-        "percent": 0.0,
+        "trend": "up",
+        "delta": 206.43,
+        "percent": 6.0,
         "previousPrice": 3427.57,
         "previousDate": "2026-12-09"
       },
       "rating": 5.0,
       "reviewCount": 6,
-      "valueScore": 3.6,
+      "valueScore": 3.4,
       "links": {
         "mediamarkt": "https://mediamarkt.pl/pl/product/_plyty-kuchenne-bosch-serie-6-piv83khc1e-czarny-150961805.html",
         "ceneo": "https://www.ceneo.pl/;szukaj-PIV83KHC1E",
@@ -58600,6 +59930,11 @@ window.PRODUCTS_DATA = {
         {
           "date": "2026-12-09",
           "mediamarkt": 3427.57,
+          "ceneo": null
+        },
+        {
+          "date": "2026-12-10",
+          "mediamarkt": 3634,
           "ceneo": null
         }
       ]
